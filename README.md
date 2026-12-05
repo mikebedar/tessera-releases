@@ -55,4 +55,15 @@ tightly the sides slide together is untried. Use an LED bulb, as printed plastic
 54 printers from ten makers are built in, and any bed can be typed in. The Bambu Studio project is written for ten
 Bambu Lab printers with one nozzle; every other printer gets the STL files.
 
-This repository holds the app's releases only.
+This repository holds the app's releases, and `filaments.json`: the list of filaments one can buy that Tessera
+matches a design's colours to. The app looks here for a later list once a day.
+
+## The filaments
+
+`filaments.json` has 2,895 filaments in 301 lines of eleven brands (Bambu Lab, Anycubic, Creality, ELEGOO, eSUN,
+Hatchbox, Inland, Overture, Polymaker, Prusament and SUNLU): each one's line, material, density, colour, the
+weight of a spool and a page it is sold on. Bambu Lab's are from the colour table Bambu Studio ships with. The
+other brands' are filament data from the [Open Filament Database](https://openfilamentdatabase.org), used under
+its MIT licence ([`OPEN-FILAMENT-DATABASE-LICENSE.txt`](OPEN-FILAMENT-DATABASE-LICENSE.txt)). Missing or wrong
+filament? [Add it to the Open Filament Database](https://openfilamentdatabase.org), and it reaches Tessera with
+the next list.

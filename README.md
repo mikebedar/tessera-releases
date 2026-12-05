@@ -55,8 +55,10 @@ tightly the sides slide together is untried. Use an LED bulb, as printed plastic
 54 printers from ten makers are built in, and any bed can be typed in. The Bambu Studio project is written for ten
 Bambu Lab printers with one nozzle; every other printer gets the STL files.
 
-This repository holds the app's releases, and `filaments.json`: the list of filaments one can buy that Tessera
-matches a design's colours to. The app looks here for a later list once a day.
+This repository holds the app's releases, and two lists the app keeps up to date from here: `filaments.json`,
+the filaments one can buy that Tessera matches a design's colours to, and `presets.json`, the presets in its
+library. From the release after 0.2 the app looks here for a later copy of each once a day, so a new filament or
+a new preset reaches it without a new build; the 0.2 beta has the lists it was built with.
 
 ## The filaments
 
@@ -67,3 +69,10 @@ other brands' are filament data from the [Open Filament Database](https://openfi
 its MIT licence ([`OPEN-FILAMENT-DATABASE-LICENSE.txt`](OPEN-FILAMENT-DATABASE-LICENSE.txt)). Missing or wrong
 filament? [Add it to the Open Filament Database](https://openfilamentdatabase.org), and it reaches Tessera with
 the next list.
+
+## The presets
+
+`presets.json` has the app's 34 presets, each a design as Tessera saves one. The newest is **Wreath**: a ring
+with a wide hole, three greens that drift in clumps, and red berries in twos and threes, in four filaments that
+are sold as they are drawn (Bambu Lab's PLA Matte Dark Green, PLA Basic Mistletoe Green, PLA Matte Grass Green
+and PLA Basic Red). It needs the release after 0.2, which can scatter an accent and size a ring's hole.

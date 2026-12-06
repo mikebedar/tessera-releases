@@ -18,7 +18,27 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
-## New in 0.4: how big can it be?
+## New in 0.5: explore
+
+Pick the shape, the size and the colours; then look around for something you like, by eye instead of by slider.
+
+![Explore showing every pattern side by side, each on a panel of the same size and colours](Docs/explore-patterns.png)
+
+- **Explore Variations** (⇧⌘E) puts the design in the middle with eight variations of it all round. Click one and
+  it moves to the middle, with new ones round it. Chips say what may change (the pieces, the pattern, the pose,
+  the colouring), and *Close*, *Further* and *Wild* how far they stray. **Back** goes to the design you came from,
+  **More** makes others, and a heart keeps a design in a row along the bottom to come back to.
+- **Every choice of one setting.** *Piece Shape*, *Pattern*, *Colouring* and *Facing* show every choice of that
+  setting at once, large, on your panel. Piece shapes are shown as a few pieces close up from an angle; patterns
+  are coloured by height so each one shows, or as the panel is coloured.
+- **Shorter controls.** The controls open with the panel, its colours and Explore. Every other setting is still
+  there, folded under *Fine-tune*.
+
+Every choice is a step Undo takes back.
+
+![Explore showing the six piece shapes, a few pieces of each close up](Docs/explore-shapes.png)
+
+## In 0.4: how big can it be?
 
 - **Frame Sections.** How many sections the frame prints in on your printer, and a menu of the largest panel for
   each number of them, worked out for your pieces, outline and frame: choose one and the panel takes that size.

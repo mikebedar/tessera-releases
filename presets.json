@@ -4,6 +4,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -105,6 +106,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -191,6 +193,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -292,6 +295,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -393,6 +397,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -479,6 +484,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -580,6 +586,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -681,6 +688,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -782,6 +790,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -883,6 +892,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -984,6 +994,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 90,
@@ -1085,6 +1096,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1186,6 +1198,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1287,6 +1300,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 24,
@@ -1388,6 +1402,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1489,6 +1504,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1590,6 +1606,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1691,6 +1708,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1792,6 +1810,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1893,6 +1912,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -1994,6 +2014,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2095,6 +2116,7 @@
     {
       "design" : {
         "accent" : 0.1,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2196,6 +2218,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 20,
@@ -2297,6 +2320,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2423,6 +2447,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2536,6 +2561,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2637,6 +2663,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2738,6 +2765,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -2839,6 +2867,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 45,
@@ -2940,6 +2969,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -3041,6 +3071,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -3142,6 +3173,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
@@ -3243,6 +3275,7 @@
     {
       "design" : {
         "accent" : 0,
+        "accentHeight" : 10,
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 20,
@@ -3369,6 +3402,8 @@
     {
       "design" : {
         "accent" : 0.06,
+        "accentFamily" : "dome",
+        "accentHeight" : 12,
         "accentPlace" : "clusters",
         "accentSeed" : 1,
         "angle" : 0,
@@ -3456,7 +3491,7 @@
         "taper" : 1,
         "tipFollows" : "none",
         "tipLeast" : 0,
-        "tipRadius" : 0,
+        "tipRadius" : 3,
         "turn" : 720,
         "twist" : 90,
         "twistFollows" : "scatter",

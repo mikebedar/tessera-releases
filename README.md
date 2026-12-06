@@ -18,7 +18,14 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
-## New in 0.3: filaments you can buy, and a wreath
+## New in 0.4: how big can it be?
+
+- **Frame Sections.** How many sections the frame prints in on your printer, and a menu of the largest panel for
+  each number of them, worked out for your pieces, outline and frame: choose one and the panel takes that size.
+  For 1 in hexagon pieces in a ring on an X1 Carbon, 8 sections go up to 25 × 25 in.
+- **Lock Ratio.** The width and height held to a ratio, 1:1 to begin with, or 4:3, 16:9 and others, wide or tall.
+
+## In 0.3: filaments you can buy, and a wreath
 
 ![The Wreath preset: blunt hexagon spikes that lean and twist every way, in three greens, with round red berries in clusters](Docs/wreath.png)
 

@@ -6,6 +6,8 @@ A Mac app for wall art and lampshades that you 3D print in small pieces. You pic
 filament colours and a light; Tessera works out every piece, shows the panel on a wall or the shade standing, and
 writes what you need to print it and put it together.
 
+![A wreath of leafy green spikes with round red berries, and three lampshades: pyramids from red to yellow, dark blocks with gold, and a tapered shade of pyramids from teal to white](Docs/showcase.png)
+
 ![Sixteen of the presets, each on a wall](Docs/presets.png)
 
 ## Download

@@ -16,6 +16,34 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
+## New in 0.3: filaments you can buy, and a wreath
+
+![The Wreath preset: blunt hexagon spikes that lean and twist every way, in three greens, with round red berries in clusters](Docs/wreath.png)
+
+- **Filaments you can buy.** Every colour of a design is matched to the nearest filament on sale, from 2,895
+  filaments in 301 lines of eleven brands. Tick the lines you print with; **Use These Colours** sets the design to
+  the spools' own colours, so the preview shows what will print, and **+3** beside a filament says the same
+  colour is sold in three other lines.
+- **A shopping list.** What to buy for the panel as it stands: each filament, about how many grams and spools,
+  and a link to its page. The kit carries the same list.
+- **Greens that go with a green.** Pick one filament and **Fill with Filaments Like This** finds the others of
+  its kind that you can buy, from dark to light.
+- **Berries.** An accent can now be scattered instead of following the tallest pieces: *Sprinkled* singly or in
+  *Clusters* of two and three, and **Shuffle Accent** moves them. With **Accent Shape** and **Accent Height** the
+  accent pieces take a shape of their own at one height: round berries among spikes. A ring's **Hole** can be
+  sized, from a full wreath to a thin hoop.
+- **Wreath**, a new preset that is all of that together, its points rounded so nothing on the wall is sharp, in
+  four Bambu Lab filaments as they are sold.
+- **Millimetres or inches**, switched at the top of the controls.
+- **Slim bars** for an open frame, with each piece's number on a small strip beside its opening.
+- **Lists that keep themselves up to date.** Once a day the app looks here for new filaments and new presets,
+  so both arrive without a new version. Nothing about you or your designs is sent.
+
+![The shopping list: a filament, an amount and a link for every colour](Docs/shopping-list-brands.png)
+
+Nothing in this version has been printed yet either: the Wreath's kit slices cleanly in Bambu Studio, without
+supports. A spool's colour differs a little from batch to batch and from its picture on a screen.
+
 ## New in 0.2: lampshades
 
 ![A lampshade of 288 pyramids in red, orange and yellow, standing in Tessera's window](Docs/lampshade.png)
@@ -43,7 +71,7 @@ tightly the sides slide together is untried. Use an LED bulb, as printed plastic
 
 ![Tessera's window: the library, a panel of leaning pyramids on a wall, and the controls](Docs/app.png)
 
-- **Design.** Start from one of 33 presets or from nothing. Make wall art or a lampshade. Choose the size and
+- **Design.** Start from one of 34 presets or from nothing. Make wall art or a lampshade. Choose the size and
   outline, a square, hexagon or triangle grid, the pieces' shape, and the pattern that sets their heights. Colours come from a palette of
   filaments, one of your own, or a picture.
 - **Look.** The panel stands on a wall in 3D, lit, and turns as you drag.
@@ -57,8 +85,8 @@ Bambu Lab printers with one nozzle; every other printer gets the STL files.
 
 This repository holds the app's releases, and two lists the app keeps up to date from here: `filaments.json`,
 the filaments one can buy that Tessera matches a design's colours to, and `presets.json`, the presets in its
-library. From the release after 0.2 the app looks here for a later copy of each once a day, so a new filament or
-a new preset reaches it without a new build; the 0.2 beta has the lists it was built with.
+library. From 0.3 on the app looks here for a later copy of each once a day, so a new filament or a new preset
+reaches it without a new build; 0.2 and earlier have the lists they were built with.
 
 ## The filaments
 
@@ -73,6 +101,6 @@ the next list.
 ## The presets
 
 `presets.json` has the app's 34 presets, each a design as Tessera saves one. The newest is **Wreath**: a ring
-with a wide hole, three greens that drift in clumps, and red berries in twos and threes, in four filaments that
-are sold as they are drawn (Bambu Lab's PLA Matte Dark Green, PLA Basic Mistletoe Green, PLA Matte Grass Green
-and PLA Basic Red). It needs the release after 0.2, which can scatter an accent and size a ring's hole.
+with a wide hole, of tall hexagon spikes with rounded points that lean and twist every way, like leaves, in three
+greens that drift in clumps, with short round red berries in twos and threes, in four filaments that are sold as they are drawn (Bambu Lab's PLA Matte Dark Green, PLA Basic Mistletoe Green, PLA Matte Grass Green
+and PLA Basic Red). It needs Tessera 0.3, which can scatter an accent, give it a shape of its own, and size a ring's hole.

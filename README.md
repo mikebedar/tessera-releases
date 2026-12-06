@@ -18,26 +18,50 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
-## New in 0.5: explore
+## New in 0.6: frames
+
+![A deep frame of square openings in two sections, keyed together down the middle, standing on a wall](Docs/frame-deep.png)
+
+0.6 is mostly about a wall panel's frame: stiffer, and harder to put together wrongly.
+
+- **Deeper frames.** On a panel, *Frame Depth* now goes from 2 mm to 80 mm. The pieces' feet reach in as far as
+  they did; behind them the bars go straight back, and a frame twice as deep bends about an eighth as much.
+- **Wider slim bars.** *Bar Width* makes slim bars wider than the slimmest (1.6 mm, up to 12 mm).
+- **Orientation Key.** A small rib on one side of every opening fits a slot in the piece's foot, so a piece goes in
+  the right way round only: turned any other way it stands visibly proud of its neighbours. On for a new design.
+- **Spring Latch (experimental).** Off unless you turn it on. A small springy beam with a catch in two sides of each
+  opening, and a pocket for each catch in the piece's foot: a piece clicks in when pressed down, stays without
+  glue, and comes out again with a firm pull. Neighbouring openings have their latches in different sides, so that
+  a bar is not notched from both sides. It has been worked out and tested in the model only: try a few pieces
+  before you print a whole panel with it.
+- **Updates from inside the app.** From 0.6 on Tessera looks for a new version once a day and offers to install
+  it; **Check for Updates…** is in the Tessera menu and in Settings. 0.5 and earlier cannot: download 0.6 by hand.
+
+![Two frames seen straight on, one of squares and one of hexagons: each opening has a beam with a catch in two opposite bars, the openings beside it have theirs in other bars, and the small blocks are the orientation key's ribs](Docs/frame-spring-latch.png)
+
+Nothing in this version has been printed yet.
+
+## In 0.5: explore
 
 Pick the shape, the size and the colours; then look around for something you like, by eye instead of by slider.
 
-![Explore showing every pattern side by side, each on a panel of the same size and colours](Docs/explore-patterns.png)
+![Explore showing every pattern side by side in 3D, each on the same white panel of smooth surfaces](Docs/explore-patterns.png)
 
 - **Explore Variations** (⇧⌘E) puts the design in the middle with eight variations of it all round. Click one and
   it moves to the middle, with new ones round it. Chips say what may change (the pieces, the pattern, the pose,
   the colouring), and *Close*, *Further* and *Wild* how far they stray. **Back** goes to the design you came from,
   **More** makes others, and a heart keeps a design in a row along the bottom to come back to.
-- **Focused panels.** A switch at the top of Explore (or a button in the controls) shows every *Piece Shape*,
-  *Pattern*, *Colouring* or *Facing* side by side, large, on your own panel: click one to use it. Piece shapes show
-  a few pieces close up from an angle; patterns are coloured by height so each one shows, or as the panel is
-  coloured.
-- **Shorter controls.** The controls open with the panel, its colours and Explore. Every other setting is still
-  there, folded under *Fine-tune*.
+- **Focused panels.** A switch at the top of Explore, or the small grid button beside *Style*, *Shape*, *Facing*
+  and *Colour By* in the controls, shows every *Piece Shape*, *Pattern*, *Colouring* or *Facing* side by side,
+  large, on your own panel: click one to use it. Piece shapes show a few pieces close up from an angle; patterns
+  are coloured by height so each one shows, or as the panel is coloured.
+- **Drawn in 3D** (from 0.6). Every picture is the preview's own 3D scene, lights, shadows and wall, held still and
+  drawn at the size it is shown.
 
-Every choice is a step Undo takes back.
+Every choice is a step Undo takes back. 0.6 also puts the controls back as they were in 0.4, every section in
+its place.
 
-![Explore showing the six piece shapes, a few pieces of each close up](Docs/explore-shapes.png)
+![Explore showing the six piece shapes in 3D, a few pieces of the Wreath close up in each](Docs/explore-shapes.png)
 
 ## In 0.4: how big can it be?
 

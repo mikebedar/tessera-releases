@@ -28,9 +28,10 @@ Pick the shape, the size and the colours; then look around for something you lik
   it moves to the middle, with new ones round it. Chips say what may change (the pieces, the pattern, the pose,
   the colouring), and *Close*, *Further* and *Wild* how far they stray. **Back** goes to the design you came from,
   **More** makes others, and a heart keeps a design in a row along the bottom to come back to.
-- **Every choice of one setting.** *Piece Shape*, *Pattern*, *Colouring* and *Facing* show every choice of that
-  setting at once, large, on your panel. Piece shapes are shown as a few pieces close up from an angle; patterns
-  are coloured by height so each one shows, or as the panel is coloured.
+- **Focused panels.** A switch at the top of Explore (or a button in the controls) shows every *Piece Shape*,
+  *Pattern*, *Colouring* or *Facing* side by side, large, on your own panel: click one to use it. Piece shapes show
+  a few pieces close up from an angle; patterns are coloured by height so each one shows, or as the panel is
+  coloured.
 - **Shorter controls.** The controls open with the panel, its colours and Explore. Every other setting is still
   there, folded under *Fine-tune*.
 

@@ -18,7 +18,33 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
-## New in 0.6: frames
+## New in 0.7: palette and painting
+
+![The palette's window: two colours are filaments you can buy, and a third is being picked from the swatches of two lines](Docs/palette-window.png)
+
+The Colour section is now two. **Palette** says which filaments there are; **Painting** says which piece takes
+which.
+
+- **The palette's window.** **Open…** opens the palette in use in a window of its own. Each colour is either a
+  colour of its own or a filament you can buy, named with its line and ticked. **Use** makes one colour the
+  nearest filament; **Match Every Colour** does the rest, giving no spool to two colours.
+- **Pick from filaments.** On the window's *Filament* side the lines you print with are laid out as swatches,
+  from dark to light, with the eight nearest the colour above them. Click one and the colour is that filament.
+  **New Palette…**, then + and a click for each, makes a whole palette out of spools you can buy.
+- **The spool you picked is the spool you buy.** A filament picked for a colour is kept with the palette and the
+  design, so the shopping list names that spool whatever lines you match in later.
+- **Shares.** A bar in Painting shows how many pieces each filament has, with its ends named. *Natural* is what
+  the pattern gives, *Even* gives every filament the same number, and *Custom* lets you drag the joins between
+  filaments. Even and Custom hold through any change of pattern, size or *Colour By*: mostly navy with a little
+  white stays that.
+- **Explore keeps the original.** Choosing a variation leaves the original in the middle with the same
+  variations round it; **Vary This** moves on from the chosen one. Dragging any picture turns them all.
+- **Frames sliced solid.** In the Bambu Studio project a wall panel's frame is printed with four walls, so a
+  spring latch's beam, the keys between sections and the tops of the bars are solid.
+
+![The Painting section: a bar of three filaments with two joins to drag, an accent's swatch at its end, and Shares set to Custom](Docs/painting.png)
+
+## In 0.6: frames
 
 ![A deep frame of square openings in two sections, keyed together down the middle, standing on a wall](Docs/frame-deep.png)
 
@@ -72,9 +98,8 @@ its place.
 ![The Wreath preset: blunt hexagon spikes that lean and twist every way, in three greens, with round red berries in clusters](Docs/wreath.png)
 
 - **Filaments you can buy.** Every colour of a design is matched to the nearest filament on sale, from 2,895
-  filaments in 301 lines of eleven brands. Tick the lines you print with; **Use These Colours** sets the design to
-  the spools' own colours, so the preview shows what will print, and **+3** beside a filament says the same
-  colour is sold in three other lines.
+  filaments in 301 lines of eleven brands. Tick the lines you print with, and set the design to the spools' own
+  colours, so the preview shows what will print (from 0.7 in the palette's window: **Match Every Colour**).
 - **A shopping list.** What to buy for the panel as it stands: each filament, about how many grams and spools,
   and a link to its page. The kit carries the same list.
 - **Greens that go with a green.** Pick one filament and **Fill with Filaments Like This** finds the others of

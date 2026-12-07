@@ -6,6 +6,40 @@
     <description>Updates to Tessera, the parametric wall-art and lampshade maker for macOS.</description>
     <language>en</language>
     <item>
+      <title>Tessera 0.7</title>
+      <pubDate>Mon, 07 Dec 2026 17:21:22 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/tessera-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Palette and Painting
+
+The Colour section is now two. **Palette** says which filaments there are; **Painting** says which piece takes which.
+
+- **Shares.** A bar in Painting shows how many pieces each filament has, with its ends named (*Lowest pieces* to *Tallest pieces*, *At the centre* to *Farthest from it*). *Natural* is what the pattern gives, *Even* gives every filament the same number, and *Custom* lets you drag the joins between filaments. Even and Custom hold through any change of pattern, size or *Colour By*: mostly navy with a little white stays that. With an accent, its filament is a swatch at the bar's end.
+- **The palette's window.** **Open…** opens the palette in use in a window of its own. Each colour is either a colour of its own or a filament you can buy, named with its line and ticked. **Use** makes one colour the nearest filament; **Match Every Colour** does the rest, giving no spool to two colours.
+- **Pick from filaments.** On the window's *Filament* side the lines you print with are laid out as swatches, from dark to light, with the eight nearest the colour above them. Click one and the colour is that filament. **New Palette…**, then + and a click for each, makes a whole palette out of spools you can buy.
+- **The spool you picked is the spool you buy.** A filament picked for a colour is kept with the palette and the design, so the shopping list names that spool whatever lines you match in later.
+- **Keep it or just use it.** *Add Palette* (or *Save Palette* for one of your own) keeps the palette for every panel; *Use Without Saving* changes this panel only. Tessera's own palettes are never changed: what you keep is a new palette that begins as one.
+
+*Match To* and *Use These Colours* have moved from the section into the window, where *Match Every Colour* does what Use These Colours did. The section says how many of the colours are filaments, and **Shopping List…** is still there.
+
+## Explore
+
+- **The original stays in the middle.** Choosing a variation makes it the design, framed and tagged *Chosen*, with the original still in the middle and the same variations round it. **Vary This** puts the chosen one in the middle with new ones round it.
+- **Turn them all.** Dragging any picture turns every picture as far as the preview turns, scroll or pinch zooms them all, and **Reset View** puts them back.
+
+## Frames
+
+- **Solid where it matters.** In the Bambu Studio project, each frame section of a wall panel is now printed with four walls laid by Arachne, so a spring latch's beam, the keys that join two sections and the tops of the bars are solid. A frame plate takes about a sixth longer and a fifth more filament. The pieces print as before.
+- **Spring Latch says why not.** A frame that is asked for spring latches and can have none (slim bars, numbers on a back, openings with no room) says so under the tick box, with the setting to change.
+
+## Install
+
+Tessera 0.6 offers this update itself; **Check for Updates…** in the Tessera menu asks now. Otherwise download `Tessera-0.7.zip`, unzip it and move Tessera to Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.]]></description>
+      <enclosure url="https://github.com/mikebedar/tessera-releases/releases/download/v0.7/Tessera-0.7.zip" type="application/octet-stream" sparkle:edSignature="7n2vqz1qwJBfmILjNvOaHc2zdUD4a3ROtKQFtMzIt+IaRvaI5sijyke+IXcntTiSS2Xv2cI0MBJl85GpXjblAg==" length="21585609"/>
+    </item>
+    <item>
       <title>Tessera 0.6</title>
       <pubDate>Mon, 07 Dec 2026 00:04:47 GMT</pubDate>
       <sparkle:version>26</sparkle:version>

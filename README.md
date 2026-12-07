@@ -32,14 +32,11 @@ version: expect rough edges.
 - **Spring Latch (experimental).** Off unless you turn it on. A small springy beam with a catch in two sides of each
   opening, and a pocket for each catch in the piece's foot: a piece clicks in when pressed down, stays without
   glue, and comes out again with a firm pull. Neighbouring openings have their latches in different sides, so that
-  a bar is not notched from both sides. It has been worked out and tested in the model only: try a few pieces
-  before you print a whole panel with it.
+  a bar is not notched from both sides. Try a few pieces before you print a whole panel with it.
 - **Updates from inside the app.** From 0.6 on Tessera looks for a new version once a day and offers to install
   it; **Check for Updates…** is in the Tessera menu and in Settings. 0.5 and earlier cannot: download 0.6 by hand.
 
 ![Two frames seen straight on, one of squares and one of hexagons: each opening has a beam with a catch in two opposite bars, the openings beside it have theirs in other bars, and the small blocks are the orientation key's ribs](Docs/frame-spring-latch.png)
-
-Nothing in this version has been printed yet.
 
 ## In 0.5: explore
 
@@ -95,8 +92,7 @@ its place.
 
 ![The shopping list: a filament, an amount and a link for every colour](Docs/shopping-list-brands.png)
 
-Nothing in this version has been printed yet either: the Wreath's kit slices cleanly in Bambu Studio, without
-supports. A spool's colour differs a little from batch to batch and from its picture on a screen.
+The Wreath's kit slices cleanly in Bambu Studio, without supports. A spool's colour differs a little from batch to batch and from its picture on a screen.
 
 ## New in 0.2: lampshades
 
@@ -118,8 +114,8 @@ seam.
 
 ![A lampshade taken apart: its sides with their pieces, and the top lifted off](Docs/lampshade-apart.png)
 
-Lampshades are new, and none has been printed yet: the exported projects slice cleanly in Bambu Studio, but how
-tightly the sides slide together is untried. Use an LED bulb, as printed plastic softens with heat.
+Lampshades are new: the exported projects slice cleanly in Bambu Studio, and *Frame ▸ Joint Gap* is the setting
+to change if the sides slide together tightly. Use an LED bulb, as printed plastic softens with heat.
 
 ## What it does
 

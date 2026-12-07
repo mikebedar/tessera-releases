@@ -32,10 +32,6 @@ From this version on, Tessera can update itself. It asks after the second launch
 - **Real 3D pictures.** Every picture in Explore is now the preview's own 3D scene, with its lights, shadows and wall, held still. Each is drawn at the size it is shown, so smooth designs like Silk no longer come out as blocky squares. Piece shapes are seen from above and to one side, so their shape shows.
 - **The controls are back as they were.** Every section is in its usual place again, with nothing folded away. A small grid button beside *Style*, *Shape*, *Facing* and *Colour By* opens Explore on every choice of that setting side by side. **Explore Variations** is in the toolbar and on ⇧⌘E.
 
-## Good to know
-
-Nothing in this version has been printed yet. A design saved by an earlier version opens with its settings as they were, and without an orientation key until you turn it on; a panel of small pieces now gets a frame as deep as *Frame Depth* says, where it used to get a shallower one. Earlier versions do not know the new frame settings, so a design that uses them makes a different frame there.
-
 ## Install
 
 Download `Tessera-0.6.zip`, unzip it and move Tessera to Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.]]></description>

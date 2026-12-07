@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tessera</title>
+    <link>https://github.com/mikebedar/tessera-releases</link>
+    <description>Updates to Tessera, the parametric wall-art and lampshade maker for macOS.</description>
+    <language>en</language>
+    <item>
+      <title>Tessera 0.6</title>
+      <pubDate>Mon, 07 Dec 2026 00:04:47 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/tessera-releases/releases</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[## Frames
+
+Tessera 0.6 is mostly about a wall panel's frame: stiffer, and harder to put together wrongly.
+
+- **Deeper frames.** On a panel, *Frame Depth* now goes from 2 mm to 80 mm. The pieces' feet reach in as far as they did; behind them the bars go straight back, and a frame twice as deep bends about an eighth as much.
+- **Wider slim bars.** With slim bars on a panel, *Bar Width* makes the bars wider than the slimmest (1.6 mm, up to 12 mm) for a stiffer frame that is a little less open.
+- **Orientation Key.** A small rib on one side of every opening fits a slot in the piece's foot, so a piece goes in the right way round only: turned any other way it stands visibly proud of its neighbours. It is on for a new design.
+- **Spring Latch (experimental).** Off unless you turn it on. A small springy beam with a catch in two sides of each opening, and a pocket for each catch in the piece's foot: a piece clicks in when pressed down, stays without glue, and comes out again with a firm pull. Neighbouring openings have their latches in different sides, so that a bar is not notched from both sides. It needs sloped bars and an open grid, and it has been worked out and tested in the model only: try a few pieces before you print a whole panel with it.
+
+The assembly guide and the notes under the frame's settings say what each frame has.
+
+## Updates from inside the app
+
+From this version on, Tessera can update itself. It asks after the second launch whether to look for new versions, then looks once a day; **Check for Updates…** in the Tessera menu and **Settings ▸ Updates** look now. Tessera 0.5 and earlier cannot do this: download this version by hand.
+
+## Explore, drawn in 3D
+
+- **Real 3D pictures.** Every picture in Explore is now the preview's own 3D scene, with its lights, shadows and wall, held still. Each is drawn at the size it is shown, so smooth designs like Silk no longer come out as blocky squares. Piece shapes are seen from above and to one side, so their shape shows.
+- **The controls are back as they were.** Every section is in its usual place again, with nothing folded away. A small grid button beside *Style*, *Shape*, *Facing* and *Colour By* opens Explore on every choice of that setting side by side. **Explore Variations** is in the toolbar and on ⇧⌘E.
+
+## Good to know
+
+Nothing in this version has been printed yet. A design saved by an earlier version opens with its settings as they were, and without an orientation key until you turn it on; a panel of small pieces now gets a frame as deep as *Frame Depth* says, where it used to get a shallower one. Earlier versions do not know the new frame settings, so a design that uses them makes a different frame there.
+
+## Install
+
+Download `Tessera-0.6.zip`, unzip it and move Tessera to Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.]]></description>
+      <enclosure url="https://github.com/mikebedar/tessera-releases/releases/download/v0.6/Tessera-0.6.zip" type="application/octet-stream" sparkle:edSignature="zDMw+eH52pD7L1j0tDTY38letArNX4cR0yaHIxgsbCqeR0vRcUgZnyyblWbqh/KPxw0JY1NEDOhOrKwd0X01Bw==" length="21491733"/>
+    </item>
+  </channel>
+</rss>

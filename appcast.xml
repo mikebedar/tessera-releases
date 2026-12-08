@@ -7,7 +7,7 @@
     <language>en</language>
     <item>
       <title>Tessera 0.8</title>
-      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 21:22:16 GMT</pubDate>
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
@@ -39,7 +39,6 @@ code { font: 12px ui-monospace, Menlo, monospace; }
 <li><strong>Joint Gap.</strong> The room between two sections of the frame is a menu like Fit: <strong>Loose</strong>, <strong>Standard</strong> or <strong>Tight</strong>, or <strong>Custom</strong> for a size of your own.</li>
 <li><strong>One way round.</strong> With <em>Orientation Key</em> on, a piece goes on one way round only: turned any other way, one side stands proud of its neighbours.</li>
 </ul>
-<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/ball-frame.png" alt="The same two sections from further back: tabs along the seam between them, a piece on its way down onto its ball, and a keyhole between four places of the bare section"></p>
 <h2>See the back</h2>
 <p>The preview now turns right round. Drag past the panel's edge and you are behind it: the wall is put away, and you see the frame's back as it lies against the wall, with the keyholes it hangs by.</p>
 <h2>A quicker library</h2>

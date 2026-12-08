@@ -36,8 +36,6 @@ Pieces now snap onto the frame. Behind every piece the frame has a ball, and the
 - **Joint Gap.** The room between two sections of the frame is a menu like Fit: **Loose**, **Standard** or **Tight**, or **Custom** for a size of your own.
 - **One way round.** With *Orientation Key* on, a piece goes on one way round only: turned any other way, one side stands proud of its neighbours.
 
-![The same two sections from further back: tabs along the seam between them, a piece on its way down onto its ball, and a keyhole between four places of the bare section](Docs/ball-frame.png)
-
 ### See the back
 
 The preview now turns right round. Drag past the panel's edge and you are behind it: the wall is put away, and you see the frame's back as it lies against the wall, with the keyholes it hangs by.

@@ -18,7 +18,43 @@ it and move Tessera to Applications.
 Tessera needs macOS 27. The app is signed and notarized by Apple, so it opens like any other. It is an early
 version: expect rough edges.
 
-## New in 0.7: palette and painting
+## New in 0.8: ball joints
+
+![Two sections of a ball-joint frame a little apart, with some pieces on and one piece turned over: a ball behind every place, tabs facing their sockets, and the six-fingered socket in the piece's back](Docs/ball-joint.png)
+
+Pieces now snap onto the frame. Behind every piece the frame has a ball, and the piece has a socket in its back: press it on from the front until it clicks, and pull it off again when you want to. Nothing is glued.
+
+### Ball joints
+
+- **A flat frame behind the pieces.** The frame is 4 mm deep, with a ball on a hub behind each piece and arms that run out from the hub. Each piece stands on a plinth with a socket of six fingers that close behind the ball, and grooves that sit on the arms, so a piece is centred, square to its neighbours and cannot turn.
+- **Every preset has them.** *Frame ▸ Attachment* chooses between **Ball Joint** and **Glue**. A design you saved before keeps what it was made with: change Attachment to give it ball joints. A socket needs a piece of about 18 mm or more (31 mm for triangles), so with Ball Joint chosen *Piece Size* stops there, and choosing it for smaller pieces makes them that large. A lampshade's pieces are glued as before.
+- **Fit.** How tight a piece is on its ball: **Loose**, **Standard** or **Tight**, or **Custom** for a size of your own between them. Printers differ by about that much, so print the new **Test Tile** preset first, one 2 inch tile and the frame behind it, and choose another Fit if the tile is hard to press on or comes off too easily.
+- **Sections that lock.** Where two sections of a frame meet, one has tabs and the other a socket for each, with a back under it. A tab drops in from the front, and the piece pressed on over the seam holds it down: with their pieces on, the sections are locked together.
+- **Hangers.** *Frame ▸ Hangers* is how many keyholes the frame has to hang by, two to begin with, and *From Top* how far down the panel they are. The frame puts them level with one another and evenly across, whatever the grid and the size of its pieces: where pieces meet, on the bar between two pieces, or on an arm behind a large one, whichever hangs the panel straight. A line under the controls and *How to Build the Frame.txt* say where to put the screws and which screws fit: a head up to 8 mm across, or up to 5.3 mm between pieces smaller than about 25 mm.
+- **Hangers by hand.** Choose *Placed ▸ By Hand* to put them where you like. The preview shows the frame alone with a dot on every spot that can take a hanger: click a dot to put one there, and click a hanger to take it away.
+- **Back.** *Closed* gives the frame a thin back, which stiffens it and carries each piece's number at its place. *Open* leaves the frame open between its bars and uses less filament; with Numbers on, a narrow strip across one opening of each place carries its number.
+- **Joint Gap.** The room between two sections of the frame is a menu like Fit: **Loose**, **Standard** or **Tight**, or **Custom** for a size of your own.
+- **One way round.** With *Orientation Key* on, a piece goes on one way round only: turned any other way, one side stands proud of its neighbours.
+
+![The same two sections from further back: tabs along the seam between them, a piece on its way down onto its ball, and a keyhole between four places of the bare section](Docs/ball-frame.png)
+
+### See the back
+
+The preview now turns right round. Drag past the panel's edge and you are behind it: the wall is put away, and you see the frame's back as it lies against the wall, with the keyholes it hangs by.
+
+### A quicker library
+
+The pictures in the library are kept between launches, so the presets and your designs are all there when Tessera opens instead of being drawn again one by one.
+
+### The Frame controls
+
+- **Only what can be made.** The Frame section is in a new order, **Attachment** first, and it offers only choices that work together. A choice that needs larger pieces or a deeper frame brings them with it: choose Ball Joint, or an Orientation Key in a glued foot, and Piece Size and Depth move to the least that hold it and stop there. The paragraphs of explanation under the controls are gone; each control's help says what it does.
+- **Sloped bars.** A wall panel's frame of openings always has sloped bars, the sturdy kind. Slim bars stay where they are needed, on a lampshade, to let its light through.
+- **Numbers that always land.** With Numbers on and the grid left open, openings too small for a number on their slopes keep their numbers on backs instead of going without.
+- **Glue pockets.** A piece that is glued in has a small pocket for the glue in each side of its foot. Put a drop of gel superglue in each and press the piece in from the front: the glue sets against the bar while the slopes round it meet plastic to plastic.
+- **Spring Latch** is put away while ball joints take its place. A design you saved with it still has it.
+
+## In 0.7: palette and painting
 
 ![The palette's window: two colours are filaments you can buy, and a third is being picked from the swatches of two lines](Docs/palette-window.png)
 

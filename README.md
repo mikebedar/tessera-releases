@@ -155,7 +155,7 @@ its place.
 
 The Wreath's kit slices cleanly in Bambu Studio, without supports. A spool's colour differs a little from batch to batch and from its picture on a screen.
 
-## New in 0.2: lampshades
+## In 0.2: lampshades
 
 ![A lampshade of 288 pyramids in red, orange and yellow, standing in Tessera's window](Docs/lampshade.png)
 
@@ -182,14 +182,16 @@ to change if the sides slide together tightly. Use an LED bulb, as printed plast
 
 ![Tessera's window: the library, a panel of leaning pyramids on a wall, and the controls](Docs/app.png)
 
-- **Design.** Start from one of 34 presets or from nothing. Make wall art or a lampshade. Choose the size and
+- **Design.** Start from one of 35 presets or from nothing. Make wall art or a lampshade. Choose the size and
   outline, a square, hexagon or triangle grid, the pieces' shape, and the pattern that sets their heights. Colours come from a palette of
   filaments, one of your own, or a picture.
-- **Look.** The panel stands on a wall in 3D, lit, and turns as you drag.
+- **Look.** The panel stands on a wall in 3D, lit, and turns as you drag, right round to its back. The frame can
+  be shown alone, or the panel drawn apart into the sections it prints in.
 - **Print.** Export writes a kit: a Bambu Studio project with every plate laid out and ready to slice, or STL files
   for any other slicer, a placement map to print on paper, and two sheets of instructions.
-- **Build.** The frame is cut into sections that fit your printer's bed and key together. Each piece has one
-  opening it fits, and the map says which.
+- **Build.** The frame is cut into sections that fit your printer's bed and lock together along their seams. Each
+  piece snaps onto a ball joint of its own, from the front and without glue, and the map says which. Keyholes in
+  the frame hang the panel on screws. Pieces under about 18 mm, and a lampshade's, are glued into openings instead.
 
 54 printers from ten makers are built in, and any bed can be typed in. The Bambu Studio project is written for ten
 Bambu Lab printers with one nozzle; every other printer gets the STL files.
@@ -211,7 +213,8 @@ the next list.
 
 ## The presets
 
-`presets.json` has the app's 34 presets, each a design as Tessera saves one. The newest is **Wreath**: a ring
-with a wide hole, of tall hexagon spikes with rounded points that lean and twist every way, like leaves, in three
-greens that drift in clumps, with short round red berries in twos and threes, in four filaments that are sold as they are drawn (Bambu Lab's PLA Matte Dark Green, PLA Basic Mistletoe Green, PLA Matte Grass Green
-and PLA Basic Red). It needs Tessera 0.3, which can scatter an accent, give it a shape of its own, and size a ring's hole.
+`presets.json` has the app's 35 presets, each a design as Tessera saves one. The newest is **Test Tile**: one
+2 inch tile and the frame behind it, the quickest print for trying how a piece snaps onto its ball and which *Fit*
+suits your printer. It needs Tessera 0.8, which has ball joints; earlier versions leave it out of their list.
+Before it came **Wreath**: a ring with a wide hole, of tall hexagon spikes with rounded points that lean and twist
+every way, like leaves, in three greens that drift in clumps, with short round red berries in twos and threes.

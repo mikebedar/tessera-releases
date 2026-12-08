@@ -6,6 +6,57 @@
     <description>Updates to Tessera, the parametric wall-art and lampshade maker for macOS.</description>
     <language>en</language>
     <item>
+      <title>Tessera 0.8</title>
+      <pubDate>Tue, 08 Dec 2026 20:57:55 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/tessera-releases/releases</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<meta charset="utf-8">
+<style>
+:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, sans-serif; margin: 12px 14px; }
+h2 { font-size: 15px; margin: 16px 0 6px; }
+h3 { font-size: 13px; margin: 14px 0 4px; }
+p, ul { margin: 6px 0; }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+code { font: 12px ui-monospace, Menlo, monospace; }
+</style>
+
+<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/ball-joint.png" alt="Two sections of a ball-joint frame a little apart, with some pieces on and one piece turned over: a ball behind every place, tabs facing their sockets, and the six-fingered socket in the piece&#x27;s back"></p>
+<p>Pieces now snap onto the frame. Behind every piece the frame has a ball, and the piece has a socket in its back: press it on from the front until it clicks, and pull it off again when you want to. Nothing is glued.</p>
+<h2>Ball joints</h2>
+<ul>
+<li><strong>A flat frame behind the pieces.</strong> The frame is 4 mm deep, with a ball on a hub behind each piece and arms that run out from the hub. Each piece stands on a plinth with a socket of six fingers that close behind the ball, and grooves that sit on the arms, so a piece is centred, square to its neighbours and cannot turn.</li>
+<li><strong>Every preset has them.</strong> <em>Frame ▸ Attachment</em> chooses between <strong>Ball Joint</strong> and <strong>Glue</strong>. A design you saved before keeps what it was made with: change Attachment to give it ball joints. A socket needs a piece of about 18 mm or more (31 mm for triangles), so with Ball Joint chosen <em>Piece Size</em> stops there, and choosing it for smaller pieces makes them that large. A lampshade's pieces are glued as before.</li>
+<li><strong>Fit.</strong> How tight a piece is on its ball: <strong>Loose</strong>, <strong>Standard</strong> or <strong>Tight</strong>, or <strong>Custom</strong> for a size of your own between them. Printers differ by about that much, so print the new <strong>Test Tile</strong> preset first, one 2 inch tile and the frame behind it, and choose another Fit if the tile is hard to press on or comes off too easily.</li>
+<li><strong>Sections that lock.</strong> Where two sections of a frame meet, one has tabs and the other a socket for each, with a back under it. A tab drops in from the front, and the piece pressed on over the seam holds it down: with their pieces on, the sections are locked together.</li>
+<li><strong>Hangers.</strong> <em>Frame ▸ Hangers</em> is how many keyholes the frame has to hang by, two to begin with, and <em>From Top</em> how far down the panel they are. The frame puts them level with one another and evenly across, whatever the grid and the size of its pieces: where pieces meet, on the bar between two pieces, or on an arm behind a large one, whichever hangs the panel straight. A line under the controls and <em>How to Build the Frame.txt</em> say where to put the screws and which screws fit: a head up to 8 mm across, or up to 5.3 mm between pieces smaller than about 25 mm.</li>
+<li><strong>Hangers by hand.</strong> Choose <em>Placed ▸ By Hand</em> to put them where you like. The preview shows the frame alone with a dot on every spot that can take a hanger: click a dot to put one there, and click a hanger to take it away.</li>
+<li><strong>Back.</strong> <em>Closed</em> gives the frame a thin back, which stiffens it and carries each piece's number at its place. <em>Open</em> leaves the frame open between its bars and uses less filament; with Numbers on, a narrow strip across one opening of each place carries its number.</li>
+<li><strong>Joint Gap.</strong> The room between two sections of the frame is a menu like Fit: <strong>Loose</strong>, <strong>Standard</strong> or <strong>Tight</strong>, or <strong>Custom</strong> for a size of your own.</li>
+<li><strong>One way round.</strong> With <em>Orientation Key</em> on, a piece goes on one way round only: turned any other way, one side stands proud of its neighbours.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/ball-frame.png" alt="The same two sections from further back: tabs along the seam between them, a piece on its way down onto its ball, and a keyhole between four places of the bare section"></p>
+<h2>See the back</h2>
+<p>The preview now turns right round. Drag past the panel's edge and you are behind it: the wall is put away, and you see the frame's back as it lies against the wall, with the keyholes it hangs by.</p>
+<h2>A quicker library</h2>
+<p>The pictures in the library are kept between launches, so the presets and your designs are all there when Tessera opens instead of being drawn again one by one.</p>
+<h2>The Frame controls</h2>
+<ul>
+<li><strong>Only what can be made.</strong> The Frame section is in a new order, <strong>Attachment</strong> first, and it offers only choices that work together. A choice that needs larger pieces or a deeper frame brings them with it: choose Ball Joint, or an Orientation Key in a glued foot, and Piece Size and Depth move to the least that hold it and stop there. The paragraphs of explanation under the controls are gone; each control's help says what it does.</li>
+<li><strong>Sloped bars.</strong> A wall panel's frame of openings always has sloped bars, the sturdy kind. Slim bars stay where they are needed, on a lampshade, to let its light through.</li>
+<li><strong>Numbers that always land.</strong> With Numbers on and the grid left open, openings too small for a number on their slopes keep their numbers on backs instead of going without.</li>
+<li><strong>Glue pockets.</strong> A piece that is glued in has a small pocket for the glue in each side of its foot. Put a drop of gel superglue in each and press the piece in from the front: the glue sets against the bar while the slopes round it meet plastic to plastic.</li>
+<li><strong>Spring Latch</strong> is put away while ball joints take its place. A design you saved with it still has it.</li>
+</ul>
+<h2>Install</h2>
+<p>Tessera 0.6 and later offer this update themselves; <strong>Check for Updates…</strong> in the Tessera menu asks now. Otherwise download <code>Tessera-0.8.zip</code>, unzip it and move Tessera to Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.</p>]]></description>
+      <enclosure url="https://github.com/mikebedar/tessera-releases/releases/download/v0.8/Tessera-0.8.zip" type="application/octet-stream" sparkle:edSignature="nrm7RVQwSAAauCOKpFwU/ldGMIuxvYjjIjqiCjoThgjcTzpVqxSnuncd9ua9jYdnR3y1w73rVDPiy7CV+d6ZBQ==" length="21745932"/>
+    </item>
+    <item>
       <title>Tessera 0.7</title>
       <pubDate>Mon, 07 Dec 2026 17:21:22 GMT</pubDate>
       <sparkle:version>32</sparkle:version>

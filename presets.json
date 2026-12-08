@@ -8,10 +8,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -20,6 +23,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "radial",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -42,6 +48,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -113,10 +122,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -125,6 +137,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -147,6 +162,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -203,10 +221,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -215,6 +236,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "radial",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -237,6 +261,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -308,10 +335,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -320,6 +350,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "radial",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -342,6 +375,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -413,10 +449,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -425,6 +464,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -447,6 +489,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -503,10 +548,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -515,6 +563,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -537,6 +588,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -608,10 +662,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 30,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -620,6 +677,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -642,6 +702,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -713,10 +776,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -725,6 +791,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "radial",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -747,6 +816,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -818,10 +890,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -830,6 +905,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -852,6 +930,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -923,10 +1004,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 40,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -935,6 +1019,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -957,6 +1044,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1028,10 +1118,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 90,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1040,6 +1133,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "sweep",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1062,6 +1158,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 600,
         "invert" : false,
         "keepsShape" : false,
@@ -1133,10 +1232,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1145,6 +1247,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1167,6 +1272,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1238,10 +1346,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1250,6 +1361,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1272,6 +1386,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1343,10 +1460,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 24,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1355,6 +1475,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1377,6 +1500,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1448,10 +1574,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1460,6 +1589,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1482,6 +1614,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1553,10 +1688,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1565,6 +1703,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1587,6 +1728,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1658,10 +1802,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1670,6 +1817,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "fan",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1692,6 +1842,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -1763,10 +1916,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 36,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1775,6 +1931,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "mosaic",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1797,6 +1956,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1868,10 +2030,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1880,6 +2045,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -1902,6 +2070,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -1973,10 +2144,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -1985,6 +2159,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "direction",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2007,6 +2184,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2078,10 +2258,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2090,6 +2273,9 @@
         "colorReversed" : false,
         "colorScale" : 190,
         "colorSeed" : 11,
+        "colorShares" : [
+
+        ],
         "colorSource" : "pattern",
         "colorWarp" : 0.7,
         "colorX" : 0,
@@ -2112,6 +2298,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2183,10 +2372,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : false,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 15,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2195,6 +2387,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2217,6 +2412,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : true,
         "keepsShape" : false,
@@ -2288,10 +2486,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 20,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 110,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2300,6 +2501,9 @@
         "colorReversed" : false,
         "colorScale" : 320,
         "colorSeed" : 5,
+        "colorShares" : [
+
+        ],
         "colorSource" : "pattern",
         "colorWarp" : 0.5,
         "colorX" : 0,
@@ -2322,6 +2526,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2393,10 +2600,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2405,6 +2615,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "direction",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2452,6 +2665,9 @@
             "y" : -0.15
           }
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2523,10 +2739,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2535,6 +2754,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "radial",
         "colorWarp" : 0.3,
         "colorX" : 0.2,
@@ -2569,6 +2791,9 @@
             "y" : -0.1
           }
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2640,10 +2865,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 25,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2652,6 +2880,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2674,6 +2905,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -2745,10 +2979,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2757,6 +2994,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2779,6 +3019,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -2850,10 +3093,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2862,6 +3108,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2884,6 +3133,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -2955,10 +3207,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 45,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -2967,6 +3222,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -2989,6 +3247,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -3060,10 +3321,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -3072,6 +3336,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -3094,6 +3361,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -3165,10 +3435,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -3177,6 +3450,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -3199,6 +3475,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 500,
         "invert" : false,
         "keepsShape" : false,
@@ -3270,10 +3549,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -3282,6 +3564,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -3304,6 +3589,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -3375,10 +3663,13 @@
         "accentPlace" : "tallest",
         "accentSeed" : 1,
         "angle" : 20,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 20,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -3387,6 +3678,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "height",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -3434,6 +3728,9 @@
             "y" : -0.15
           }
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 400,
         "invert" : false,
         "keepsShape" : false,
@@ -3506,10 +3803,13 @@
         "accentPlace" : "clusters",
         "accentSeed" : 1,
         "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
         "cell" : 18,
+        "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
         "colorMatch" : "color",
@@ -3518,6 +3818,9 @@
         "colorReversed" : false,
         "colorScale" : 220,
         "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
         "colorSource" : "drift",
         "colorWarp" : 0.3,
         "colorX" : 0,
@@ -3540,6 +3843,9 @@
         "guides" : [
 
         ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : true,
         "height" : 460,
         "invert" : false,
         "keepsShape" : false,
@@ -3603,7 +3909,107 @@
       },
       "id" : "wreath",
       "name" : "Wreath"
+    },
+    {
+      "design" : {
+        "accent" : 0,
+        "accentHeight" : 10,
+        "accentPlace" : "tallest",
+        "accentSeed" : 1,
+        "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
+        "barWidth" : 1.6,
+        "bars" : "sloped",
+        "bestSurface" : false,
+        "cell" : 53.34,
+        "closedBack" : true,
+        "colorAngle" : 0,
+        "colorDetail" : 2,
+        "colorMatch" : "color",
+        "colorPattern" : "ripples",
+        "colorRepeats" : 1,
+        "colorReversed" : false,
+        "colorScale" : 220,
+        "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
+        "colorSource" : "height",
+        "colorWarp" : 0.3,
+        "colorX" : 0,
+        "colorY" : 0,
+        "contrast" : 0.5,
+        "curl" : 0,
+        "detail" : 1,
+        "dither" : 0,
+        "edgeRadius" : 0,
+        "facing" : "uphill",
+        "family" : "column",
+        "fitter" : "harp",
+        "focusX" : 0,
+        "focusY" : 0,
+        "form" : "wall",
+        "frameGap" : 0.2,
+        "frameThickness" : 12.7,
+        "gap" : 2.54,
+        "grid" : "square",
+        "guides" : [
+
+        ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangers" : false,
+        "height" : 53.34,
+        "invert" : false,
+        "keepsShape" : false,
+        "lean" : 0,
+        "leanFollows" : "none",
+        "leanLeast" : 0,
+        "lightAzimuth" : 315,
+        "lightElevation" : 30,
+        "maxHeight" : 8,
+        "minHeight" : 6,
+        "mixing" : "weave",
+        "numberPlace" : "grid",
+        "numbered" : true,
+        "orientationKey" : true,
+        "outline" : "rectangle",
+        "palette" : {
+          "colors" : [
+            {
+              "b" : 0.9137254901960784,
+              "g" : 0.9372549019607843,
+              "r" : 0.9450980392156862
+            }
+          ],
+          "id" : "chalk",
+          "name" : "Chalk"
+        },
+        "pattern" : "ripples",
+        "printQuality" : "standard",
+        "profile" : "cell",
+        "ringHole" : 0.42,
+        "scale" : 200,
+        "seed" : 1,
+        "spin" : 70,
+        "springLatch" : false,
+        "symmetry" : "none",
+        "taper" : 1,
+        "tipFollows" : "none",
+        "tipLeast" : 0,
+        "tipRadius" : 0,
+        "turn" : 180,
+        "twist" : 0,
+        "twistFollows" : "none",
+        "twistLeast" : 0,
+        "warp" : 0,
+        "width" : 53.34
+      },
+      "id" : "test-tile",
+      "name" : "Test Tile",
+      "needs" : 2
     }
   ],
-  "updated" : "2026-12-05"
+  "updated" : "2026-12-08"
 }

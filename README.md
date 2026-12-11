@@ -25,7 +25,7 @@
 
 ## Start from a preset, or from nothing
 
-Tessera comes with 35 presets, and new ones reach the app on their own. Each is somewhere to start: change
+Tessera comes with 39 presets, and new ones reach the app on their own. Each is somewhere to start: change
 anything about it and the design is yours.
 
 ![Sixteen of the presets, each on a wall](Docs/presets.png)
@@ -60,7 +60,8 @@ like, with an accent scattered over the top. The shopping list says how many spo
 ## Not only for walls
 
 The same design goes round a lampshade, straight or tapered, in a frame of its own with a top that sits on the
-lamp. A ring of leaning pieces with a scatter of round red ones makes a wreath.
+lamp. A straight shade's frame can print lying flat, as staves hinged to one another that roll round into the
+shade. A ring of leaning pieces with a scatter of round red ones makes a wreath.
 
 ![A wreath of leafy green spikes with round red berries, and three lampshades: pyramids from red to yellow, dark blocks with gold, and a tapered shade of pyramids from teal to white](Docs/showcase.png)
 
@@ -70,7 +71,7 @@ Tessera designs the parts as well as the picture.
 
 - **Pieces that snap on.** Behind every piece the frame has a ball, and the piece has a socket in its back. Press
   it on from the front until it clicks; pull it off again if you change your mind. Nothing is glued. Pieces
-  smaller than about 18 mm, and a lampshade's, are glued into openings instead.
+  smaller than about 18 mm, and a tapered lampshade's, are glued into openings instead.
 - **A frame that fits your printer.** The frame is cut into sections that fit the bed, with tabs that lock one
   section to the next where there is room for them. 54 printers from ten makers are built in, and any bed can be
   typed in.
@@ -113,4 +114,4 @@ or a new preset reaches it without a new build.
   under its MIT licence ([`OPEN-FILAMENT-DATABASE-LICENSE.txt`](OPEN-FILAMENT-DATABASE-LICENSE.txt)). Missing or
   wrong filament? [Add it to the Open Filament Database](https://openfilamentdatabase.org), and it reaches Tessera
   with the next list.
-- **`presets.json`** has the app's 35 presets, each a design as Tessera saves one.
+- **`presets.json`** has the app's 39 presets, each a design as Tessera saves one.

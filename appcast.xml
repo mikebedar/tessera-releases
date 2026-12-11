@@ -6,6 +6,63 @@
     <description>Updates to Tessera, the parametric wall-art and lampshade maker for macOS.</description>
     <language>en</language>
     <item>
+      <title>Tessera 0.9</title>
+      <pubDate>Fri, 11 Dec 2026 20:18:05 GMT</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/tessera-releases/releases</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<meta charset="utf-8">
+<style>
+:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, sans-serif; margin: 12px 14px; }
+h2 { font-size: 15px; margin: 16px 0 6px; }
+h3 { font-size: 13px; margin: 14px 0 4px; }
+p, ul { margin: 6px 0; }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+code { font: 12px ui-monospace, Menlo, monospace; }
+</style>
+
+<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/staves-taken-apart.png" alt="The app&#x27;s window with a lampshade taken apart: each stave of its frame stands by itself with the column of pieces that goes on it, the ring lifted out above, and in the controls Size By, Pieces Round and the Finished Size"></p>
+<p>A lampshade's ball-joint frame can now print lying flat, as staves hinged to one another. And the size you ask for is the size Tessera makes, with the finished size always shown beside it.</p>
+<h2>A lampshade frame that prints flat</h2>
+<ul>
+<li><strong>Ball joints on a lampshade.</strong> A straight lampshade can now have <em>Frame ▸ Attachment ▸ Ball Joint</em>: a ball behind every piece, on a strut up the middle of each face, and a socket in the piece's back that snaps over it from outside the shade. A tapered shade's pieces are still glued.</li>
+<li><strong>Frame Prints: Flat.</strong> With ball joints, <em>Frame Prints</em> chooses how the frame is made. <strong>Standing</strong> makes sides as tall as the shade that print upright. <strong>Flat</strong> makes a stave behind each column of pieces, printed lying down. A hook at the edge of each stave snaps over a pin in the next, so the staves go together flat on a table. Press the pieces on, then roll the mat round into the shade. A ring drops into the top and turns to lock, and the shade hangs by it. The hinges and the ring are hidden behind the pieces.</li>
+<li><strong>Taken apart, stave by stave.</strong> The taken-apart view shows each stave by itself, unhooked from the next, with the pieces that go on it, and the ring lifted out.</li>
+</ul>
+<h2>Sizes that are what you get</h2>
+<ul>
+<li><strong>Size By.</strong> The first section now has a <strong>Size By</strong> switch. By the panel: give a <em>Width</em>, a <em>Height</em> and <em>Pieces Across</em>, and the pieces are sized to share the width, so the panel is as wide as you asked. By the piece: give a <em>Piece Size</em>, <em>Pieces Across</em> and <em>Rows</em>, and the panel is the size they make. A lampshade has the same switch, with <em>Pieces Round</em>. If an outline can't be made with a count, the count moves on to the next one that can.</li>
+<li><strong>Finished Size.</strong> Under the size, <strong>Finished Size</strong> always shows what will be made, whichever way you size it.</li>
+<li><strong>Fields that stop at what can be made.</strong> <em>Round Edges</em> and <em>Round Tips</em> stop at what a piece of the chosen size has room for. <em>Shortest</em> goes no higher than <em>Tallest</em>, and a tapered shade's <em>Top</em> offers only the sizes it can be made in.</li>
+<li><strong>Number bars you can steer.</strong> Dragging across a number bar now moves through its range the way a slider would, instead of racing to the end. A click that slips a little only puts the cursor in the field.</li>
+</ul>
+<h2>Frames</h2>
+<ul>
+<li><strong>Struts only.</strong> A ball-joint frame is now made of struts that run from ball to ball, without the bars it had before.</li>
+<li><strong>Three kinds of hanger.</strong> <em>Frame ▸ Hang By</em> chooses <strong>Keyholes</strong>, which lift off again; <strong>Screws Through</strong>, holes to screw the bare frame to the wall before the pieces go on and cover them, the firmest for a large panel; or <strong>Sawtooth</strong>, a row of notches to move the panel along until it hangs level.</li>
+<li><strong>Large pieces.</strong> A piece over 100 mm snaps onto more balls: one behind its middle and one toward each corner. Press it on over its middle first, then over each of the others. A frame's sections no longer have a fixed largest size.</li>
+<li><strong>Seams that lock under small pieces.</strong> Where two sections meet under small pieces, the tab now stands astride the seam, so seams lock from 20 mm squares and hexagons and 35 mm triangles. Below that, the Frame section names the <em>Piece Size</em> that would lock them.</li>
+<li><strong>Outlines.</strong> A panel always keeps its outline. A piece stays when the outline covers half of it or more, and a piece that would hang on by only a corner is left out. <em>Keep Shape</em> is gone: Rectangle, Oval and Arch take a width and a height, and the other outlines take one <em>Size</em>.</li>
+<li><strong>Only what works together.</strong> More of the controls now hold each other to what can be made, and move along with a change instead of leaving a design that can't be built.</li>
+</ul>
+<h2>Presets and the library</h2>
+<ul>
+<li><strong>39 presets.</strong> <strong>Honeycomb</strong>, <strong>Sunburst</strong>, <strong>Inkblot</strong> and <strong>Terrazzo</strong> are new. Every preset now uses ball joints, and Kintsugi and Wreath have 20 mm pieces so that all their seams lock.</li>
+<li><strong>A library that folds away.</strong> <strong>Show Library</strong> in the View menu (Control-Command-S), or the toolbar button, hides and shows the library to give the preview more room.</li>
+</ul>
+<h2>Privacy</h2>
+<ul>
+<li><strong>Crash reports and usage statistics.</strong> Tessera now reports crashes and failures, and which of its parts are used, so problems can be found and fixed. <strong>Settings ▸ Privacy</strong> has a switch for each, <strong>Crash &amp; Problem Reports</strong> and <strong>Usage Statistics</strong>, both on to begin with, and lists every report and what it carries. A design's name, its pictures, file paths and the names of palettes and printers are never sent.</li>
+</ul>
+<h2>Install</h2>
+<p>Tessera 0.6 and later offer this update themselves; <strong>Check for Updates…</strong> in the Tessera menu asks now. Otherwise download <code>Tessera-0.9.zip</code>, unzip it and move Tessera to Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.</p>]]></description>
+      <enclosure url="https://github.com/mikebedar/tessera-releases/releases/download/v0.9/Tessera-0.9.zip" type="application/octet-stream" sparkle:edSignature="MBcIJcTrfFp8ggSggh8DagwrCe+7RmVAQzYP6Gkv8jjWEJ2+VE7plPhnqCkX4wIYjwjtWLjZ6aFC6SywbE1pDg==" length="22573980"/>
+    </item>
+    <item>
       <title>Tessera 0.8</title>
       <pubDate>Tue, 08 Dec 2026 21:22:16 GMT</pubDate>
       <sparkle:version>33</sparkle:version>

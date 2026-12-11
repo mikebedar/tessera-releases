@@ -50,10 +50,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -98,6 +98,8 @@
         "ringHole" : 0.42,
         "scale" : 110,
         "seed" : 12,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -164,10 +166,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -197,6 +199,8 @@
         "ringHole" : 0.42,
         "scale" : 260,
         "seed" : 18,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -263,10 +267,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.85,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -311,6 +315,8 @@
         "ringHole" : 0.42,
         "scale" : 240,
         "seed" : 6,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 75,
         "springLatch" : false,
         "symmetry" : "none",
@@ -377,10 +383,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.4,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -392,7 +398,7 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "oval",
+        "outline" : "circle",
         "palette" : {
           "colors" : [
             {
@@ -425,6 +431,8 @@
         "ringHole" : 0.42,
         "scale" : 170,
         "seed" : 3,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 90,
         "springLatch" : false,
         "symmetry" : "none",
@@ -491,10 +499,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -524,6 +532,8 @@
         "ringHole" : 0.42,
         "scale" : 140,
         "seed" : 5,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -574,7 +584,7 @@
         "curl" : 0,
         "detail" : 2,
         "dither" : 0.7,
-        "edgeRadius" : 0,
+        "edgeRadius" : 4,
         "facing" : "uphill",
         "family" : "dome",
         "fitter" : "harp",
@@ -590,10 +600,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -609,28 +619,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.1411764705882353,
-              "g" : 0.17647058823529413,
-              "r" : 0.12156862745098039
+              "b" : 0.43137254901960786,
+              "g" : 0.49019607843137253,
+              "r" : 0.5411764705882353
             },
             {
-              "b" : 0.2784313725490196,
-              "g" : 0.4196078431372549,
-              "r" : 0.2901960784313726
+              "b" : 0.6509803921568628,
+              "g" : 0.7215686274509804,
+              "r" : 0.7686274509803922
             },
             {
-              "b" : 0.48627450980392156,
-              "g" : 0.6941176470588235,
-              "r" : 0.615686274509804
+              "b" : 0.807843137254902,
+              "g" : 0.8705882352941177,
+              "r" : 0.9019607843137255
             },
             {
-              "b" : 0.8117647058823529,
-              "g" : 0.9019607843137255,
-              "r" : 0.9254901960784314
+              "b" : 0.9411764705882353,
+              "g" : 0.9686274509803922,
+              "r" : 0.9803921568627451
             }
           ],
-          "id" : "moss",
-          "name" : "Moss"
+          "id" : "linen",
+          "name" : "Linen"
         },
         "pattern" : "ripples",
         "printQuality" : "standard",
@@ -638,6 +648,8 @@
         "ringHole" : 0.42,
         "scale" : 190,
         "seed" : 27,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -657,10 +669,10 @@
     },
     {
       "design" : {
-        "accent" : 0,
+        "accent" : 0.07,
         "accentHeight" : 10,
-        "accentPlace" : "tallest",
-        "accentSeed" : 1,
+        "accentPlace" : "sprinkled",
+        "accentSeed" : 4,
         "angle" : 0,
         "ballFit" : 0.28,
         "ballJoint" : true,
@@ -704,10 +716,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -723,28 +735,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.2901960784313726,
-              "g" : 0.19607843137254902,
-              "r" : 0.07058823529411765
+              "b" : 0.16862745098039217,
+              "g" : 0.18823529411764706,
+              "r" : 0.06274509803921569
             },
             {
-              "b" : 0.5490196078431373,
+              "b" : 0.3607843137254902,
               "g" : 0.47843137254901963,
               "r" : 0.12156862745098039
             },
             {
-              "b" : 0.8117647058823529,
-              "g" : 0.8156862745098039,
-              "r" : 0.5607843137254902
+              "b" : 0.6431372549019608,
+              "g" : 0.8117647058823529,
+              "r" : 0.4980392156862745
             },
             {
-              "b" : 0.9529411764705882,
+              "b" : 0.9098039215686274,
               "g" : 0.9647058823529412,
-              "r" : 0.9490196078431372
+              "r" : 0.9333333333333333
             }
           ],
-          "id" : "tide",
-          "name" : "Tide"
+          "id" : "jade",
+          "name" : "Jade"
         },
         "pattern" : "ripples",
         "printQuality" : "standard",
@@ -752,6 +764,8 @@
         "ringHole" : 0.42,
         "scale" : 200,
         "seed" : 11,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -818,10 +832,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -866,6 +880,8 @@
         "ringHole" : 0.42,
         "scale" : 160,
         "seed" : 9,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -916,7 +932,7 @@
         "curl" : 0,
         "detail" : 2,
         "dither" : 0.7,
-        "edgeRadius" : 0,
+        "edgeRadius" : 2.5,
         "facing" : "uphill",
         "family" : "column",
         "fitter" : "harp",
@@ -932,10 +948,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -980,6 +996,8 @@
         "ringHole" : 0.42,
         "scale" : 200,
         "seed" : 12,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1046,10 +1064,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.5,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1094,6 +1112,8 @@
         "ringHole" : 0.42,
         "scale" : 190,
         "seed" : 21,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1160,10 +1180,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 600,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1208,6 +1228,8 @@
         "ringHole" : 0.42,
         "scale" : 190,
         "seed" : 8,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1274,10 +1296,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1322,6 +1344,8 @@
         "ringHole" : 0.42,
         "scale" : 170,
         "seed" : 4,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1388,10 +1412,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1436,6 +1460,8 @@
         "ringHole" : 0.42,
         "scale" : 240,
         "seed" : 21,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1502,10 +1528,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1550,6 +1576,8 @@
         "ringHole" : 0.42,
         "scale" : 210,
         "seed" : 7,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1616,10 +1644,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1664,6 +1692,8 @@
         "ringHole" : 0.42,
         "scale" : 230,
         "seed" : 33,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "quad",
@@ -1730,10 +1760,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1778,6 +1808,8 @@
         "ringHole" : 0.42,
         "scale" : 260,
         "seed" : 15,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1844,10 +1876,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.5,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1859,7 +1891,7 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "oval",
+        "outline" : "circle",
         "palette" : {
           "colors" : [
             {
@@ -1892,6 +1924,8 @@
         "ringHole" : 0.42,
         "scale" : 230,
         "seed" : 4,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 90,
         "springLatch" : false,
         "symmetry" : "none",
@@ -1958,10 +1992,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -1977,28 +2011,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.12156862745098039,
-              "g" : 0.10196078431372549,
-              "r" : 0.11372549019607843
+              "b" : 0.3686274509803922,
+              "g" : 0.1843137254901961,
+              "r" : 0.10980392156862745
             },
             {
-              "b" : 0.07450980392156863,
-              "g" : 0.10980392156862745,
-              "r" : 0.5490196078431373
+              "b" : 0.22745098039215686,
+              "g" : 0.20392156862745098,
+              "r" : 0.8470588235294118
             },
             {
-              "b" : 0.0784313725490196,
-              "g" : 0.39215686274509803,
-              "r" : 0.8901960784313725
+              "b" : 0.19607843137254902,
+              "g" : 0.7137254901960784,
+              "r" : 0.9490196078431372
             },
             {
-              "b" : 0.3254901960784314,
-              "g" : 0.7686274509803922,
+              "b" : 0.8941176470588236,
+              "g" : 0.9450980392156862,
               "r" : 0.9647058823529412
             }
           ],
-          "id" : "ember",
-          "name" : "Ember"
+          "id" : "parade",
+          "name" : "Parade"
         },
         "pattern" : "cells",
         "printQuality" : "standard",
@@ -2006,6 +2040,8 @@
         "ringHole" : 0.42,
         "scale" : 200,
         "seed" : 17,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2072,10 +2108,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2120,6 +2156,8 @@
         "ringHole" : 0.42,
         "scale" : 260,
         "seed" : 23,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2186,10 +2224,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2205,28 +2243,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.2901960784313726,
-              "g" : 0.19607843137254902,
-              "r" : 0.07058823529411765
+              "b" : 0.2,
+              "g" : 0.08627450980392157,
+              "r" : 0.054901960784313725
             },
             {
-              "b" : 0.5490196078431373,
-              "g" : 0.47843137254901963,
-              "r" : 0.12156862745098039
+              "b" : 0.6196078431372549,
+              "g" : 0.24705882352941178,
+              "r" : 0.29411764705882354
             },
             {
-              "b" : 0.8117647058823529,
-              "g" : 0.8156862745098039,
-              "r" : 0.5607843137254902
+              "b" : 0.6039215686274509,
+              "g" : 0.7019607843137254,
+              "r" : 0.16862745098039217
             },
             {
-              "b" : 0.9529411764705882,
-              "g" : 0.9647058823529412,
-              "r" : 0.9490196078431372
+              "b" : 0.7098039215686275,
+              "g" : 0.9607843137254902,
+              "r" : 0.8431372549019608
             }
           ],
-          "id" : "tide",
-          "name" : "Tide"
+          "id" : "aurora",
+          "name" : "Aurora"
         },
         "pattern" : "flow",
         "printQuality" : "standard",
@@ -2234,6 +2272,8 @@
         "ringHole" : 0.42,
         "scale" : 240,
         "seed" : 9,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2300,10 +2340,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2348,6 +2388,8 @@
         "ringHole" : 0.42,
         "scale" : 260,
         "seed" : 18,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2373,11 +2415,11 @@
         "accentSeed" : 1,
         "angle" : 0,
         "ballFit" : 0.28,
-        "ballJoint" : false,
+        "ballJoint" : true,
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
-        "cell" : 15,
+        "cell" : 20,
         "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
@@ -2414,10 +2456,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : true,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2462,6 +2504,8 @@
         "ringHole" : 0.42,
         "scale" : 300,
         "seed" : 31,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2528,10 +2572,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2576,6 +2620,8 @@
         "ringHole" : 0.42,
         "scale" : 190,
         "seed" : 3,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2667,10 +2713,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2715,6 +2761,8 @@
         "ringHole" : 0.42,
         "scale" : 280,
         "seed" : 14,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2793,10 +2841,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.7,
         "leanFollows" : "guides",
         "leanLeast" : 0,
@@ -2841,6 +2889,8 @@
         "ringHole" : 0.42,
         "scale" : 300,
         "seed" : 6,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -2907,10 +2957,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -2955,6 +3005,8 @@
         "ringHole" : 0.42,
         "scale" : 260,
         "seed" : 22,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3021,13 +3073,13 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
-        "lean" : 0.4,
-        "leanFollows" : "none",
-        "leanLeast" : 0,
+        "lean" : 0.6,
+        "leanFollows" : "distance",
+        "leanLeast" : 0.15,
         "lightAzimuth" : 315,
         "lightElevation" : 28,
         "maxHeight" : 24,
@@ -3036,32 +3088,32 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "oval",
+        "outline" : "circle",
         "palette" : {
           "colors" : [
             {
-              "b" : 0.12156862745098039,
-              "g" : 0.10196078431372549,
-              "r" : 0.11372549019607843
+              "b" : 0.29411764705882354,
+              "g" : 0.10588235294117647,
+              "r" : 0.16862745098039217
             },
             {
-              "b" : 0.07450980392156863,
-              "g" : 0.10980392156862745,
-              "r" : 0.5490196078431373
+              "b" : 0.43529411764705883,
+              "g" : 0.22745098039215686,
+              "r" : 0.6980392156862745
             },
             {
-              "b" : 0.0784313725490196,
-              "g" : 0.39215686274509803,
-              "r" : 0.8901960784313725
+              "b" : 0.29411764705882354,
+              "g" : 0.47058823529411764,
+              "r" : 0.9490196078431372
             },
             {
-              "b" : 0.3254901960784314,
-              "g" : 0.7686274509803922,
-              "r" : 0.9647058823529412
+              "b" : 0.47843137254901963,
+              "g" : 0.8235294117647058,
+              "r" : 1
             }
           ],
-          "id" : "ember",
-          "name" : "Ember"
+          "id" : "sunset",
+          "name" : "Sunset"
         },
         "pattern" : "bloom",
         "printQuality" : "standard",
@@ -3069,13 +3121,15 @@
         "ringHole" : 0.42,
         "scale" : 150,
         "seed" : 2,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
         "taper" : 1,
         "tipFollows" : "none",
         "tipLeast" : 0,
-        "tipRadius" : 0,
+        "tipRadius" : 2,
         "turn" : 180,
         "twist" : 0,
         "twistFollows" : "none",
@@ -3118,7 +3172,7 @@
         "contrast" : 0.5,
         "curl" : 0,
         "detail" : 2,
-        "dither" : 0.3,
+        "dither" : 0.2,
         "edgeRadius" : 0,
         "facing" : "uphill",
         "family" : "column",
@@ -3135,10 +3189,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3150,32 +3204,22 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "rectangle",
+        "outline" : "square",
         "palette" : {
           "colors" : [
             {
-              "b" : 0.11764705882352941,
-              "g" : 0.10980392156862745,
-              "r" : 0.10588235294117647
+              "b" : 0.0784313725490196,
+              "g" : 0.0784313725490196,
+              "r" : 0.0784313725490196
             },
             {
-              "b" : 0.36470588235294116,
-              "g" : 0.34509803921568627,
-              "r" : 0.3333333333333333
-            },
-            {
-              "b" : 0.6980392156862745,
-              "g" : 0.6784313725490196,
-              "r" : 0.6627450980392157
-            },
-            {
-              "b" : 0.9450980392156862,
+              "b" : 0.9372549019607843,
               "g" : 0.9529411764705882,
-              "r" : 0.9529411764705882
+              "r" : 0.9568627450980393
             }
           ],
-          "id" : "graphite",
-          "name" : "Graphite"
+          "id" : "ink",
+          "name" : "Ink"
         },
         "pattern" : "resonance",
         "printQuality" : "standard",
@@ -3183,6 +3227,8 @@
         "ringHole" : 0.42,
         "scale" : 190,
         "seed" : 1,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3249,10 +3295,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3268,28 +3314,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.1607843137254902,
+              "b" : 0.058823529411764705,
+              "g" : 0.0784313725490196,
+              "r" : 0.12941176470588237
+            },
+            {
+              "b" : 0.16470588235294117,
               "g" : 0.22745098039215686,
-              "r" : 0.3568627450980392
+              "r" : 0.3607843137254902
             },
             {
-              "b" : 0.22745098039215686,
-              "g" : 0.396078431372549,
-              "r" : 0.7098039215686275
+              "b" : 0.35294117647058826,
+              "g" : 0.47843137254901963,
+              "r" : 0.6313725490196078
             },
             {
-              "b" : 0.49411764705882355,
-              "g" : 0.6823529411764706,
-              "r" : 0.8627450980392157
-            },
-            {
-              "b" : 0.8274509803921568,
-              "g" : 0.9058823529411765,
-              "r" : 0.9568627450980393
+              "b" : 0.7647058823529411,
+              "g" : 0.8470588235294118,
+              "r" : 0.9176470588235294
             }
           ],
-          "id" : "sandstone",
-          "name" : "Sandstone"
+          "id" : "walnut",
+          "name" : "Walnut"
         },
         "pattern" : "basket",
         "printQuality" : "standard",
@@ -3297,6 +3343,8 @@
         "ringHole" : 0.42,
         "scale" : 150,
         "seed" : 7,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3363,10 +3411,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3378,39 +3426,41 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "oval",
+        "outline" : "circle",
         "palette" : {
           "colors" : [
             {
-              "b" : 0.10588235294117647,
-              "g" : 0.09411764705882353,
-              "r" : 0.09019607843137255
+              "b" : 0.06274509803921569,
+              "g" : 0.15294117647058825,
+              "r" : 0.22745098039215686
             },
             {
-              "b" : 0.2196078431372549,
-              "g" : 0.2,
-              "r" : 0.1843137254901961
+              "b" : 0.058823529411764705,
+              "g" : 0.4,
+              "r" : 0.6392156862745098
             },
             {
-              "b" : 0.3843137254901961,
-              "g" : 0.3568627450980392,
-              "r" : 0.33725490196078434
+              "b" : 0.22745098039215686,
+              "g" : 0.7019607843137254,
+              "r" : 0.9098039215686274
             },
             {
-              "b" : 0.2549019607843137,
-              "g" : 0.6431372549019608,
-              "r" : 0.8509803921568627
+              "b" : 0.7568627450980392,
+              "g" : 0.9333333333333333,
+              "r" : 0.984313725490196
             }
           ],
-          "id" : "gilded",
-          "name" : "Gilded"
+          "id" : "honey",
+          "name" : "Honey"
         },
         "pattern" : "seedhead",
         "printQuality" : "standard",
-        "profile" : "cell",
+        "profile" : "circle",
         "ringHole" : 0.42,
         "scale" : 110,
         "seed" : 1,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3477,10 +3527,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 500,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3492,32 +3542,32 @@
         "numberPlace" : "back",
         "numbered" : false,
         "orientationKey" : true,
-        "outline" : "rectangle",
+        "outline" : "square",
         "palette" : {
           "colors" : [
             {
-              "b" : 0.25882352941176473,
-              "g" : 0.09803921568627451,
-              "r" : 0.13725490196078433
+              "b" : 0.26666666666666666,
+              "g" : 0.10980392156862745,
+              "r" : 0.06274509803921569
             },
             {
-              "b" : 0.5568627450980392,
-              "g" : 0.32941176470588235,
-              "r" : 0.3686274509803922
+              "b" : 0.6588235294117647,
+              "g" : 0.2784313725490196,
+              "r" : 0.1411764705882353
             },
             {
-              "b" : 0.5411764705882353,
-              "g" : 0.5254901960784314,
-              "r" : 0.8784313725490196
+              "b" : 0.9019607843137255,
+              "g" : 0.6666666666666666,
+              "r" : 0.5568627450980392
             },
             {
-              "b" : 0.7411764705882353,
-              "g" : 0.8588235294117647,
-              "r" : 0.9764705882352941
+              "b" : 0.984313725490196,
+              "g" : 0.9568627450980393,
+              "r" : 0.9490196078431372
             }
           ],
-          "id" : "dusk",
-          "name" : "Dusk"
+          "id" : "cobalt",
+          "name" : "Cobalt"
         },
         "pattern" : "lattice",
         "printQuality" : "standard",
@@ -3525,6 +3575,8 @@
         "ringHole" : 0.42,
         "scale" : 170,
         "seed" : 1,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3591,10 +3643,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3610,28 +3662,28 @@
         "palette" : {
           "colors" : [
             {
-              "b" : 0.11764705882352941,
-              "g" : 0.10980392156862745,
-              "r" : 0.10588235294117647
+              "b" : 0.18823529411764706,
+              "g" : 0.1450980392156863,
+              "r" : 0.10980392156862745
             },
             {
-              "b" : 0.36470588235294116,
-              "g" : 0.34509803921568627,
-              "r" : 0.3333333333333333
+              "b" : 0.4392156862745098,
+              "g" : 0.36470588235294116,
+              "r" : 0.2901960784313726
             },
             {
-              "b" : 0.6980392156862745,
-              "g" : 0.6784313725490196,
-              "r" : 0.6627450980392157
+              "b" : 0.7568627450980392,
+              "g" : 0.6941176470588235,
+              "r" : 0.6235294117647059
             },
             {
-              "b" : 0.9450980392156862,
-              "g" : 0.9529411764705882,
-              "r" : 0.9529411764705882
+              "b" : 0.9607843137254902,
+              "g" : 0.9490196078431372,
+              "r" : 0.9333333333333333
             }
           ],
-          "id" : "graphite",
-          "name" : "Graphite"
+          "id" : "slate",
+          "name" : "Slate"
         },
         "pattern" : "facets",
         "printQuality" : "standard",
@@ -3639,6 +3691,8 @@
         "ringHole" : 0.42,
         "scale" : 230,
         "seed" : 5,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3730,10 +3784,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 400,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.3,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3778,6 +3832,8 @@
         "ringHole" : 0.42,
         "scale" : 110,
         "seed" : 9,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3808,7 +3864,7 @@
         "barWidth" : 1.6,
         "bars" : "sloped",
         "bestSurface" : false,
-        "cell" : 18,
+        "cell" : 20,
         "closedBack" : true,
         "colorAngle" : 0,
         "colorDetail" : 2,
@@ -3845,10 +3901,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : true,
         "height" : 460,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0.9,
         "leanFollows" : "scatter",
         "leanLeast" : 0.4,
@@ -3893,6 +3949,8 @@
         "ringHole" : 0.5,
         "scale" : 30,
         "seed" : 5,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -3905,10 +3963,479 @@
         "twistFollows" : "scatter",
         "twistLeast" : -90,
         "warp" : 1,
-        "width" : 560
+        "width" : 460
       },
       "id" : "wreath",
       "name" : "Wreath"
+    },
+    {
+      "design" : {
+        "accent" : 0,
+        "accentHeight" : 10,
+        "accentPlace" : "tallest",
+        "accentSeed" : 1,
+        "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
+        "barWidth" : 1.6,
+        "bars" : "sloped",
+        "bestSurface" : false,
+        "cell" : 26,
+        "closedBack" : true,
+        "colorAngle" : 0,
+        "colorDetail" : 2,
+        "colorMatch" : "color",
+        "colorPattern" : "ripples",
+        "colorRepeats" : 1,
+        "colorReversed" : false,
+        "colorScale" : 220,
+        "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
+        "colorSource" : "height",
+        "colorWarp" : 0.3,
+        "colorX" : 0,
+        "colorY" : 0,
+        "contrast" : 0.5,
+        "curl" : 0,
+        "detail" : 3,
+        "dither" : 0.5,
+        "edgeRadius" : 2.5,
+        "facing" : "uphill",
+        "family" : "column",
+        "fitter" : "harp",
+        "focusX" : 0,
+        "focusY" : 0,
+        "form" : "wall",
+        "frameGap" : 0.2,
+        "frameThickness" : 5,
+        "gap" : 1.2,
+        "grid" : "hex",
+        "guides" : [
+
+        ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
+        "hangers" : true,
+        "height" : 520,
+        "invert" : true,
+        "lean" : 0.3,
+        "leanFollows" : "none",
+        "leanLeast" : 0,
+        "lightAzimuth" : 315,
+        "lightElevation" : 28,
+        "maxHeight" : 22,
+        "minHeight" : 5,
+        "mixing" : "weave",
+        "numberPlace" : "back",
+        "numbered" : false,
+        "orientationKey" : true,
+        "outline" : "hexagon",
+        "palette" : {
+          "colors" : [
+            {
+              "b" : 0.06274509803921569,
+              "g" : 0.15294117647058825,
+              "r" : 0.22745098039215686
+            },
+            {
+              "b" : 0.058823529411764705,
+              "g" : 0.4,
+              "r" : 0.6392156862745098
+            },
+            {
+              "b" : 0.22745098039215686,
+              "g" : 0.7019607843137254,
+              "r" : 0.9098039215686274
+            },
+            {
+              "b" : 0.7568627450980392,
+              "g" : 0.9333333333333333,
+              "r" : 0.984313725490196
+            }
+          ],
+          "id" : "honey",
+          "name" : "Honey"
+        },
+        "pattern" : "cells",
+        "printQuality" : "standard",
+        "profile" : "cell",
+        "ringHole" : 0.42,
+        "scale" : 150,
+        "seed" : 12,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
+        "spin" : 70,
+        "springLatch" : false,
+        "symmetry" : "none",
+        "taper" : 1,
+        "tipFollows" : "none",
+        "tipLeast" : 0,
+        "tipRadius" : 0,
+        "turn" : 180,
+        "twist" : 0,
+        "twistFollows" : "none",
+        "twistLeast" : 0,
+        "warp" : 0.25,
+        "width" : 520
+      },
+      "id" : "honeycomb",
+      "name" : "Honeycomb"
+    },
+    {
+      "design" : {
+        "accent" : 0,
+        "accentHeight" : 10,
+        "accentPlace" : "tallest",
+        "accentSeed" : 1,
+        "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
+        "barWidth" : 1.6,
+        "bars" : "sloped",
+        "bestSurface" : false,
+        "cell" : 40,
+        "closedBack" : true,
+        "colorAngle" : 0,
+        "colorDetail" : 2,
+        "colorMatch" : "color",
+        "colorPattern" : "ripples",
+        "colorRepeats" : 1,
+        "colorReversed" : false,
+        "colorScale" : 220,
+        "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
+        "colorSource" : "radial",
+        "colorWarp" : 0.3,
+        "colorX" : 0,
+        "colorY" : 0,
+        "contrast" : 0.5,
+        "curl" : 0,
+        "detail" : 1,
+        "dither" : 0.6,
+        "edgeRadius" : 0,
+        "facing" : "uphill",
+        "family" : "pyramid",
+        "fitter" : "harp",
+        "focusX" : 0,
+        "focusY" : 0,
+        "form" : "wall",
+        "frameGap" : 0.2,
+        "frameThickness" : 5,
+        "gap" : 1,
+        "grid" : "triangle",
+        "guides" : [
+          {
+            "angle" : 0,
+            "bend" : 0,
+            "clockwise" : false,
+            "fade" : 320,
+            "kind" : "away",
+            "lean" : 0,
+            "lift" : 0.4,
+            "reach" : 40,
+            "strength" : 1,
+            "x" : 0,
+            "y" : 0
+          }
+        ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
+        "hangers" : true,
+        "height" : 560,
+        "invert" : false,
+        "lean" : 0.7,
+        "leanFollows" : "distance",
+        "leanLeast" : 0.1,
+        "lightAzimuth" : 315,
+        "lightElevation" : 30,
+        "maxHeight" : 26,
+        "minHeight" : 5,
+        "mixing" : "weave",
+        "numberPlace" : "back",
+        "numbered" : false,
+        "orientationKey" : true,
+        "outline" : "starburst",
+        "palette" : {
+          "colors" : [
+            {
+              "b" : 0.29411764705882354,
+              "g" : 0.10588235294117647,
+              "r" : 0.16862745098039217
+            },
+            {
+              "b" : 0.43529411764705883,
+              "g" : 0.22745098039215686,
+              "r" : 0.6980392156862745
+            },
+            {
+              "b" : 0.29411764705882354,
+              "g" : 0.47058823529411764,
+              "r" : 0.9490196078431372
+            },
+            {
+              "b" : 0.47843137254901963,
+              "g" : 0.8235294117647058,
+              "r" : 1
+            }
+          ],
+          "id" : "sunset",
+          "name" : "Sunset"
+        },
+        "pattern" : "ripples",
+        "printQuality" : "standard",
+        "profile" : "cell",
+        "ringHole" : 0.42,
+        "scale" : 150,
+        "seed" : 2,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
+        "spin" : 70,
+        "springLatch" : false,
+        "symmetry" : "none",
+        "taper" : 1,
+        "tipFollows" : "none",
+        "tipLeast" : 0,
+        "tipRadius" : 1.5,
+        "turn" : 180,
+        "twist" : 0,
+        "twistFollows" : "none",
+        "twistLeast" : 0,
+        "warp" : 0.1,
+        "width" : 560
+      },
+      "id" : "sunburst",
+      "name" : "Sunburst"
+    },
+    {
+      "design" : {
+        "accent" : 0,
+        "accentHeight" : 10,
+        "accentPlace" : "tallest",
+        "accentSeed" : 1,
+        "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
+        "barWidth" : 1.6,
+        "bars" : "sloped",
+        "bestSurface" : false,
+        "cell" : 20,
+        "closedBack" : true,
+        "colorAngle" : 0,
+        "colorDetail" : 2,
+        "colorMatch" : "color",
+        "colorPattern" : "ripples",
+        "colorRepeats" : 1,
+        "colorReversed" : true,
+        "colorScale" : 220,
+        "colorSeed" : 7,
+        "colorShares" : [
+
+        ],
+        "colorSource" : "height",
+        "colorWarp" : 0.3,
+        "colorX" : 0,
+        "colorY" : 0,
+        "contrast" : 0.7,
+        "curl" : 0,
+        "detail" : 3,
+        "dither" : 0.15,
+        "edgeRadius" : 0,
+        "facing" : "uphill",
+        "family" : "dome",
+        "fitter" : "harp",
+        "focusX" : 0,
+        "focusY" : 0,
+        "form" : "wall",
+        "frameGap" : 0.2,
+        "frameThickness" : 5,
+        "gap" : 1,
+        "grid" : "hex",
+        "guides" : [
+
+        ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
+        "hangers" : true,
+        "height" : 400,
+        "invert" : false,
+        "lean" : 0.3,
+        "leanFollows" : "none",
+        "leanLeast" : 0,
+        "lightAzimuth" : 315,
+        "lightElevation" : 30,
+        "maxHeight" : 20,
+        "minHeight" : 4,
+        "mixing" : "weave",
+        "numberPlace" : "back",
+        "numbered" : false,
+        "orientationKey" : true,
+        "outline" : "rectangle",
+        "palette" : {
+          "colors" : [
+            {
+              "b" : 0.0784313725490196,
+              "g" : 0.0784313725490196,
+              "r" : 0.0784313725490196
+            },
+            {
+              "b" : 0.9372549019607843,
+              "g" : 0.9529411764705882,
+              "r" : 0.9568627450980393
+            }
+          ],
+          "id" : "ink",
+          "name" : "Ink"
+        },
+        "pattern" : "flow",
+        "printQuality" : "standard",
+        "profile" : "cell",
+        "ringHole" : 0.42,
+        "scale" : 210,
+        "seed" : 41,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
+        "spin" : 70,
+        "springLatch" : false,
+        "symmetry" : "mirror",
+        "taper" : 1,
+        "tipFollows" : "none",
+        "tipLeast" : 0,
+        "tipRadius" : 0,
+        "turn" : 180,
+        "twist" : 0,
+        "twistFollows" : "none",
+        "twistLeast" : 0,
+        "warp" : 0.9,
+        "width" : 600
+      },
+      "id" : "inkblot",
+      "name" : "Inkblot"
+    },
+    {
+      "design" : {
+        "accent" : 0,
+        "accentHeight" : 10,
+        "accentPlace" : "tallest",
+        "accentSeed" : 1,
+        "angle" : 0,
+        "ballFit" : 0.28,
+        "ballJoint" : true,
+        "barWidth" : 1.6,
+        "bars" : "sloped",
+        "bestSurface" : false,
+        "cell" : 20,
+        "closedBack" : true,
+        "colorAngle" : 0,
+        "colorDetail" : 2,
+        "colorMatch" : "color",
+        "colorPattern" : "ripples",
+        "colorRepeats" : 1,
+        "colorReversed" : false,
+        "colorScale" : 220,
+        "colorSeed" : 7,
+        "colorShares" : [
+          1,
+          1.5,
+          1.5,
+          6
+        ],
+        "colorSource" : "scatter",
+        "colorWarp" : 0.3,
+        "colorX" : 0,
+        "colorY" : 0,
+        "contrast" : 0.5,
+        "curl" : 0,
+        "detail" : 3,
+        "dither" : 0.6,
+        "edgeRadius" : 3,
+        "facing" : "uphill",
+        "family" : "column",
+        "fitter" : "harp",
+        "focusX" : 0,
+        "focusY" : 0,
+        "form" : "wall",
+        "frameGap" : 0.2,
+        "frameThickness" : 5,
+        "gap" : 0.8,
+        "grid" : "hex",
+        "guides" : [
+
+        ],
+        "hangerCount" : 2,
+        "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
+        "hangers" : true,
+        "height" : 400,
+        "invert" : false,
+        "lean" : 0.3,
+        "leanFollows" : "none",
+        "leanLeast" : 0,
+        "lightAzimuth" : 315,
+        "lightElevation" : 34,
+        "maxHeight" : 9,
+        "minHeight" : 4,
+        "mixing" : "weave",
+        "numberPlace" : "back",
+        "numbered" : false,
+        "orientationKey" : true,
+        "outline" : "rectangle",
+        "palette" : {
+          "colors" : [
+            {
+              "b" : 0.2901960784313726,
+              "g" : 0.23529411764705882,
+              "r" : 0.07058823529411765
+            },
+            {
+              "b" : 0.30196078431372547,
+              "g" : 0.3764705882352941,
+              "r" : 0.8862745098039215
+            },
+            {
+              "b" : 0.6039215686274509,
+              "g" : 0.7215686274509804,
+              "r" : 0.9568627450980393
+            },
+            {
+              "b" : 0.9019607843137255,
+              "g" : 0.9450980392156862,
+              "r" : 0.9686274509803922
+            }
+          ],
+          "id" : "reef",
+          "name" : "Reef"
+        },
+        "pattern" : "cells",
+        "printQuality" : "standard",
+        "profile" : "cell",
+        "ringHole" : 0.42,
+        "scale" : 90,
+        "seed" : 8,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
+        "spin" : 70,
+        "springLatch" : false,
+        "symmetry" : "none",
+        "taper" : 1,
+        "tipFollows" : "none",
+        "tipLeast" : 0,
+        "tipRadius" : 0,
+        "turn" : 180,
+        "twist" : 0,
+        "twistFollows" : "none",
+        "twistLeast" : 0,
+        "warp" : 0.6,
+        "width" : 600
+      },
+      "id" : "terrazzo",
+      "name" : "Terrazzo"
     },
     {
       "design" : {
@@ -3959,10 +4486,10 @@
         ],
         "hangerCount" : 2,
         "hangerDrop" : 0.12,
+        "hangerStyle" : "keyhole",
         "hangers" : false,
         "height" : 53.34,
         "invert" : false,
-        "keepsShape" : false,
         "lean" : 0,
         "leanFollows" : "none",
         "leanLeast" : 0,
@@ -3974,7 +4501,7 @@
         "numberPlace" : "grid",
         "numbered" : true,
         "orientationKey" : true,
-        "outline" : "rectangle",
+        "outline" : "square",
         "palette" : {
           "colors" : [
             {
@@ -3992,6 +4519,8 @@
         "ringHole" : 0.42,
         "scale" : 200,
         "seed" : 1,
+        "shadeBallJoint" : false,
+        "shadeStaves" : false,
         "spin" : 70,
         "springLatch" : false,
         "symmetry" : "none",
@@ -4011,5 +4540,5 @@
       "needs" : 2
     }
   ],
-  "updated" : "2026-12-08"
+  "updated" : "2026-12-10"
 }

@@ -44,7 +44,8 @@ change a setting and the whole panel is worked out again while you watch.
 - **Preview.** The panel stands on a wall, lit. Drag to turn it, right round to its back.
 
 Not sure what you want? **Explore** lays variations of your design side by side: other piece shapes, patterns,
-poses and colourings, close to what you have or far from it. Choose one and carry on from there.
+poses and colourings, close to what you have or far from it. It looks at each before showing it, and offers
+only ones that look good and look different. Choose one and carry on from there.
 
 ![Explore: nine variations of one design side by side, with other piece shapes and patterns](Docs/window-explore.png)
 
@@ -81,6 +82,7 @@ Tessera designs the parts as well as the picture.
 
 **Export** writes a kit: a Bambu Studio project with every plate laid out and ready to slice, or STL files for
 any other slicer, a map of where each piece goes to print on paper, and two sheets of instructions.
+**Show Plates** lays every plate out on its bed first, as the slicer will get it.
 
 <table>
   <tr>
@@ -96,7 +98,7 @@ any other slicer, a map of where each piece goes to print on paper, and two shee
 ## Get Tessera
 
 **[Download the latest version](https://github.com/mikebedar/tessera-releases/releases)**: open the newest release,
-download `Tessera-<version>.zip`, unzip it and move Tessera to Applications.
+download `Tessera-<version>.dmg`, open it and drag Tessera into Applications.
 
 Tessera needs macOS 27. It is signed and notarized by Apple, so it opens like any other app, and it offers each
 new version itself. It is an early version: expect rough edges. Each

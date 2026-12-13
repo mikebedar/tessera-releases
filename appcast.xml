@@ -6,6 +6,69 @@
     <description>Updates to Tessera, the parametric wall-art and lampshade maker for macOS.</description>
     <language>en</language>
     <item>
+      <title>Tessera 0.10</title>
+      <pubDate>Sun, 13 Dec 2026 18:41:42 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/mikebedar/tessera-releases/releases</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<meta charset="utf-8">
+<style>
+:root { color-scheme: light dark; }
+body { font: 13px/1.45 -apple-system, sans-serif; margin: 12px 14px; }
+h2 { font-size: 15px; margin: 16px 0 6px; }
+h3 { font-size: 13px; margin: 14px 0 4px; }
+p, ul { margin: 6px 0; }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+code { font: 12px ui-monospace, Menlo, monospace; }
+</style>
+
+<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/explore-taste.png" alt="Explore on Whirlpool at Further: the original in the middle, framed, with eight variations round it: a bloom of dark and pale pieces, a spiral on fins, on wedges, on columns and on domes, and a swirl of pyramids that lean round a centre"></p>
+<p>Explore now has a sense of taste: it judges every variation before showing it, and only offers ones that look good and look different. A new view lays out every plate as your slicer will get it. And frames come in fewer sections, packed tighter onto their plates.</p>
+<h2>Explore</h2>
+<ul>
+<li><strong>Variations worth looking at.</strong> Explore makes several candidates for every picture it shows and looks at each one. A panel with hardly any relief, pieces that don't follow their neighbours, colours scattered where they should make shapes, one colour where the palette has several, or little light and dark is passed over. So is anything that looks like the original or like a variation already shown. You get the best eight, as far from the original as <em>Close</em>, <em>Further</em> or <em>Wild</em> asks.</li>
+<li><strong>Close shows.</strong> A <em>Close</em> variation now differs from the original by enough to see.</li>
+<li><strong>Ideas from the presets.</strong> <em>Further</em> and <em>Wild</em> sometimes take a whole part from one of the presets (its pieces, its pattern or its colouring) and try it on your design.</li>
+<li><strong>Chips that do something.</strong> <strong>Pose</strong> is off for pieces that face no way (columns, domes, surfaces) unless <strong>Pieces</strong> may change too, and <strong>Colouring</strong> is off for a palette of one filament.</li>
+<li><strong>No waiting on the window.</strong> Variations are made in the background. Each picture shows a spinner until its variation is ready.</li>
+</ul>
+<h2>Show Plates</h2>
+<p><img src="https://raw.githubusercontent.com/mikebedar/tessera-releases/main/Docs/show-plates.png" alt="Show Plates on Galaxy: thirteen dark print beds in rows, each with a bronze corner, holding the pieces of one filament each (black, red, orange, yellow) and then the grey frame sections, each bed labelled Plate 1 to Plate 13"></p>
+<ul>
+<li><strong>Every plate, on its bed.</strong> <strong>Show Plates</strong> (⇧⌘L, or the new button in the view bar) puts the plates in the preview's place: the pieces' plates, one filament to each, then the frame's sections where they lie. Each bed shows the corner the printer keeps clear, and its plate number. With <strong>Frame Only</strong> on, it shows the frame's plates alone.</li>
+</ul>
+<h2>Frames and plates</h2>
+<ul>
+<li><strong>Fewer sections.</strong> A frame is cut into fewer, larger sections where the bed allows.</li>
+<li><strong>Plates packed by shape.</strong> Frame sections are fitted onto each plate by their real outlines, turned where that helps, so fewer plates hold them, all clear of the printer's corner.</li>
+<li><strong>Hangers your way.</strong> <em>Frame ▸ Placed</em> offers <strong>In a Row</strong>, <strong>Grid</strong>, <strong>Every Section</strong> and <strong>By Hand</strong>. <strong>Every Section</strong> gives each section a hanger of its own, in the smaller size where the larger has no room. The pieces over a hanger leave room for its head, and the guide names a screw that suits.</li>
+</ul>
+<h2>Smoother editing</h2>
+<ul>
+<li><strong>Changes don't hold up the window.</strong> The panel is worked out again in the background as you change the design, so dragging a control on a large panel stays smooth. <strong>Print Placement Map…</strong> is made in the background too.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Plates the slicer accepts.</strong> Frame sections and long lampshade staves are kept off the printer's clear corner. Hub sockets on wide lampshades with large pieces no longer meet, and a tapered lampshade's tongues are never longer than the bed.</li>
+<li><strong>Numbers on every piece that should have one.</strong> Round ball-jointed pieces, and pieces on lampshades, now always carry the numbers the frame and the map say they do.</li>
+<li><strong>Hangers by hand.</strong> Going from <strong>Every Section</strong> to <strong>By Hand</strong> keeps the smaller hangers. The <strong>Hangers</strong> count shows how many are placed. A double-click on a dot no longer places a hanger and takes it away again. The build guide says to hold a section in place where it has no screw, and gives the drop and notches for both sizes when a frame mixes them.</li>
+<li><strong>Up to date after a change.</strong> After a change of printer, the preview, the placement map and the hanger dots show the new printer's frame. The shopping list follows <strong>Check for New Filaments</strong>.</li>
+<li><strong>Export and the map.</strong> A failed export no longer leaves a half-written kit folder. The placement map's wall pages are never clipped, and a long title fits its page.</li>
+<li><strong>Explore.</strong> Variations that would quietly change the piece size are no longer offered.</li>
+<li><strong>Damaged files.</strong> A design with an empty palette or a zero-size picture opens safely.</li>
+</ul>
+<h2>A disk image to install from</h2>
+<ul>
+<li><strong>Drag to Applications.</strong> Tessera now downloads as a disk image: open it and drag Tessera into Applications.</li>
+</ul>
+<h2>Install</h2>
+<p>Tessera 0.6 and later offer this update themselves; <strong>Check for Updates…</strong> in the Tessera menu asks now. Otherwise download <code>Tessera-0.10.dmg</code>, open it and drag Tessera into Applications. Tessera needs macOS 27; the app is signed and notarized by Apple.</p>]]></description>
+      <enclosure url="https://github.com/mikebedar/tessera-releases/releases/download/v0.10/Tessera-0.10.zip" type="application/octet-stream" sparkle:edSignature="+fNhzZRB+6fiMUG8mqBOa7HsCGJQX883lCPZrPmAlCJO8Nv//HG9Z+bYyjSaMsCteBHW+1Ovrt3frO0H39AxDw==" length="22674261"/>
+    </item>
+    <item>
       <title>Tessera 0.9</title>
       <pubDate>Fri, 11 Dec 2026 20:18:05 GMT</pubDate>
       <sparkle:version>43</sparkle:version>
